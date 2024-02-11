@@ -1,0 +1,1634 @@
+[*] 2024-02-05 23:26:58.261238+07:00 Connecting to server ... (Thread 1)
+[*] 2024-02-05 23:26:58.261994+07:00 Connecting to server ... (Thread 2)
+[*] 2024-02-05 23:26:58.263150+07:00 Connecting to server ... (Thread 4)
+[*] 2024-02-05 23:26:58.262559+07:00 Connecting to server ... (Thread 7)
+[*] 2024-02-05 23:26:58.263272+07:00 Connecting to server ... (Thread 6)
+[*] 2024-02-05 23:26:58.263484+07:00 Connecting to server ... (Thread 9)
+[*] 2024-02-05 23:26:58.263726+07:00 Connecting to server ... (Thread 8)
+[*] 2024-02-05 23:26:58.262160+07:00 Connecting to server ... (Thread 3)
+[*] 2024-02-05 23:26:58.262356+07:00 Connecting to server ... (Thread 5)
+[*] 2024-02-05 23:26:58.263641+07:00 Connecting to server ... (Thread 10)
+[*] 2024-02-05 23:26:58.291192+07:00 Waiting for messages. (Thread 4)
+[*] 2024-02-05 23:26:58.291484+07:00 Waiting for messages. (Thread 5)
+[*] 2024-02-05 23:26:58.291715+07:00 Waiting for messages. (Thread 8)
+[*] 2024-02-05 23:26:58.291928+07:00 Waiting for messages. (Thread 1)
+[*] 2024-02-05 23:26:58.292132+07:00 Waiting for messages. (Thread 3)
+[*] 2024-02-05 23:26:58.292353+07:00 Waiting for messages. (Thread 9)
+[*] 2024-02-05 23:26:58.292571+07:00 Waiting for messages. (Thread 10)
+[*] 2024-02-05 23:26:58.292785+07:00 Waiting for messages. (Thread 2)
+[*] 2024-02-05 23:26:58.294090+07:00 Waiting for messages. (Thread 7)
+[*] 2024-02-05 23:26:58.295674+07:00 Waiting for messages. (Thread 6)
+[x] Received 2024-02-10 17:49:31.970058+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 2)
+[Get Response Code] 2024-02-10 17:49:31.992836+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 2)
+[Get Full Response] 2024-02-10 17:49:31.992887+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: getDataPaymentVaFromId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 118</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 118<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Trying to get property 'c_openapiUrlCallbackVa' of non-object</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 118</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 118<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: getDataPaymentVaFromId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 119</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 119<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Trying to get property 'c_openapiCredentialKey' of non-object</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 119</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 119<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_subMerchantId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 134</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 134<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 140</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 140<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinRecurringVaId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 141</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 141<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: c_vaNumber</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 143</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 143<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: c_amount</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 144</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 144<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: c_fee</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 145</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 145<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: c_isSettlementRealtime</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 146</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 146<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: c_datetimeSettlement</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 147</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 147<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-10 17:49:31","responseCode":"VA_DYNAMIC_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 2)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 17:53:44.205217+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 9)
+[Get Response Code] 2024-02-10 17:53:44.226688+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 9)
+[Get Full Response] 2024-02-10 17:53:44.226745+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: getDataPaymentVaFromId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 118</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 118<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Trying to get property 'c_openapiUrlCallbackVa' of non-object</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 118</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 118<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: getDataPaymentVaFromId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 119</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 119<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Trying to get property 'c_openapiCredentialKey' of non-object</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 119</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 119<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-10 17:53:44","responseCode":"SUCCESS","responseDetail":false} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 9)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 17:54:00.735187+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 3)
+[Get Response Code] 2024-02-10 17:54:01.036759+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 3)
+[Get Full Response] 2024-02-10 17:54:01.036814+07:00 [xx] {"responseDatetime":"2024-02-10 17:54:01","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 3)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:08:11.545157+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:08:11.603779+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:08:11.603842+07:00 [xx] {"responseDatetime":"2024-02-10 18:08:11","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:08:48.799186+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 8)
+[Get Response Code] 2024-02-10 18:08:48.823206+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 8)
+[Get Full Response] 2024-02-10 18:08:48.823257+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:08:48', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"7uiQb2bsHkdsHmB6Lu2zfTnzy5ujvF\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 8)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:08:54.334165+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 5)
+[Get Response Code] 2024-02-10 18:08:54.356151+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 5)
+[Get Full Response] 2024-02-10 18:08:54.356199+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:08:54', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"7uiQb2bsHkdsHmB6Lu2zfTnzy5ujvF\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 5)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:09:07.176153+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 4)
+[Get Response Code] 2024-02-10 18:09:07.197514+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 4)
+[Get Full Response] 2024-02-10 18:09:07.197564+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:09:07', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"7uiQb2bsHkdsHmB6Lu2zfTnzy5ujvF\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 4)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:09:25.948237+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 10)
+[Get Response Code] 2024-02-10 18:09:25.970142+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 10)
+[Get Full Response] 2024-02-10 18:09:25.970196+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:09:25', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"7uiQb2bsHkdsHmB6Lu2zfTnzy5ujvF\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 10)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:10:43.616172+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 7)
+[Get Response Code] 2024-02-10 18:10:43.637451+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 7)
+[Get Full Response] 2024-02-10 18:10:43.637506+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:10:43', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"250875c487d751dd52d66ef68af4731aa256b66d326de00be5c8433f77c429a6\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 7)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:11:05.254194+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 6)
+[x] Received 2024-02-10 18:11:05.255687+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 2)
+[x] Received 2024-02-10 18:11:05.257050+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 9)
+[Get Response Code] 2024-02-10 18:11:05.285067+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 6)
+[Get Full Response] 2024-02-10 18:11:05.285109+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:11:05', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"250875c487d751dd52d66ef68af4731aa256b66d326de00be5c8433f77c429a6\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 6)
+================ (Thread {self.thread_id})
+[Get Response Code] 2024-02-10 18:11:05.287362+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 2)
+[Get Full Response] 2024-02-10 18:11:05.287419+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:11:05', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"250875c487d751dd52d66ef68af4731aa256b66d326de00be5c8433f77c429a6\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 2)
+================ (Thread {self.thread_id})
+Exception in thread Thread-8:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-5:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-4:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-10:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-7:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-6:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+
+Exception in thread Thread-2:
+Traceback (most recent call last):
+  File "/usr/lib64/python3.6/threading.py", line 916, in _bootstrap_inner
+    self.run()
+  File "/home/gatewaypython/consumer_notification_va.py", line 88, in run
+    channel.start_consuming()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1883, in start_consuming
+    self._process_data_events(time_limit=None)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 2044, in _process_data_events
+    self.connection.process_data_events(time_limit=time_limit)
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 851, in process_data_events
+    self._dispatch_channel_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 567, in _dispatch_channel_events
+    impl_channel._get_cookie()._dispatch_events()
+  File "/usr/local/lib/python3.6/site-packages/pika/adapters/blocking_connection.py", line 1511, in _dispatch_events
+    evt.properties, evt.body)
+  File "/home/gatewaypython/consumer_notification_va.py", line 71, in callback
+    priority=int(properties.priority) + 1,
+TypeError: int() argument must be a string, a bytes-like object or a number, not 'NoneType'
+[Get Response Code] 2024-02-10 18:11:05.288232+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 9)
+[Get Full Response] 2024-02-10 18:11:05.288268+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:11:05', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"250875c487d751dd52d66ef68af4731aa256b66d326de00be5c8433f77c429a6\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 9)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:11:07.460193+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 3)
+[Get Response Code] 2024-02-10 18:11:07.481884+07:00 [xx] 500 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 3)
+[Get Full Response] 2024-02-10 18:11:07.481939+07:00 [xx] <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1048</p><p>Column 'c_requestHeader' cannot be null</p><p>INSERT INTO `openapi_log_callback` (`ref_merchantId`, `c_type`, `c_typeChannel`, `ref_cashinPaymentVaId`, `c_invoiceNo`, `c_merchantTransactionId`, `c_urlDestination`, `c_requestDatetime`, `c_requestHeader`, `c_requestBody`) VALUES ('1231', 'Va', 'Dynamic', '10', 'VA_240209_00000010', '1707496374208000', 'https://stagginggatewayinternal.gidi.co.id/Rabbitmq/Va', '2024-02-10 18:11:07', NULL, '{\"merchantId\":\"1231\",\"submerchantId\":\"1\",\"channelId\":\"va_bni\",\"channelType\":\"Dynamic\",\"invoiceNo\":\"VA_240209_00000010\",\"transactionId\":\"1707496374208000\",\"vaNumber\":\"8558151502554039\",\"datetimePayment\":\"2024-02-09 23:51:06\",\"amount\":\"13000.00\",\"fee\":\"2500.00\",\"isSettlementRealtime\":\"0\",\"settlementDate\":\"2024-02-12 18:00:00\",\"signature\":\"250875c487d751dd52d66ef68af4731aa256b66d326de00be5c8433f77c429a6\"}')</p><p>Filename: models/M_Global.php</p><p>Line Number: 202</p>	</div>
+</body>
+</html> [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 3)
+================ (Thread {self.thread_id})
+[x] Received 2024-02-10 18:11:50.772248+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:11:51.335110+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:11:51.335171+07:00 [xx] {"responseDatetime":"2024-02-10 18:11:51","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.256172+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.371765+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.371824+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.372539+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.427260+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.427315+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.427631+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.479659+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.479714+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.479997+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.531258+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.531312+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.531611+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.583517+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.583568+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.583847+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.636680+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.636738+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.637033+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.689060+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.689112+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.689407+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.741780+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.741836+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:13:05.742124+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:13:05.794481+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:13:05.794536+07:00 [xx] {"responseDatetime":"2024-02-10 18:13:05","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:18:10.353285+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:18:10.407169+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:18:10.407229+07:00 [xx] {"responseDatetime":"2024-02-10 18:18:10","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:22:36.557170+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:22:36.611590+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:22:36.611647+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: requestCurl</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 261</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 261<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 261</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 261<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-10 18:22:36","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:22:45.802174+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:22:45.856274+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:22:45.856333+07:00 [xx] {"responseDatetime":"2024-02-10 18:22:45","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:38:54.412235+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"13","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:38:54.466809+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '13', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:38:54.466867+07:00 [xx] {"responseDatetime":"2024-02-10 18:38:54","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '13', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:39:18.346153+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:39:18.399577+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:39:18.399631+07:00 [xx] {"responseDatetime":"2024-02-10 18:39:18","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 18:39:29.893252+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"11","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 18:39:29.946899+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '11', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 18:39:29.946957+07:00 [xx] {"responseDatetime":"2024-02-10 18:39:29","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '11', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-10 19:02:25.540244+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":14,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-10 19:02:25.594024+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 14, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-10 19:02:25.594083+07:00 [xx] {"responseDatetime":"2024-02-10 19:02:25","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 14, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+

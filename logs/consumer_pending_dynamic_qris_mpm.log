@@ -1,0 +1,987 @@
+ [*] 2024-02-06 02:15:20.349141+07:00 Connecting to server ... 
+ [*] 2024-02-06 02:15:20.362159+07:00 Waiting for messages.
+ [x] Received 2024-02-06 02:15:20.363879+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"88","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:15:20.914632+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:15:20.914685+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 367</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 141<br />
+			Function: update			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: updateVaDynamic			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1054</p><p>Unknown column 'c_rawData' in 'field list'</p><p>UPDATE `cashin_dynamic_va` SET `c_status` = 'Created', `c_rawData` = '00020101021226730021COM.GUDANGVOUCHER.WWW011893600916300257613602154842111190000010303UME51450015ID.OR.GPNQR.WWW02154842111190000010303UME520448165303360540410005802ID5916Testing Merchant6015JAKARTA SELATAN61051224062450110000121uhhc0520240206100894uhhcX41V0703A01630403A6', `ref_cashinExternalLogVaIdCreate` = 121
+WHERE `id` IS NULL</p><p>Filename: models/M_Global.php</p><p>Line Number: 141</p>	</div>
+</body>
+</html> {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:15:20.914832+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"89","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:15:21.087969+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:15:21.088027+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 367</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 141<br />
+			Function: update			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: updateVaDynamic			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1054</p><p>Unknown column 'c_rawData' in 'field list'</p><p>UPDATE `cashin_dynamic_va` SET `c_status` = 'Created', `c_rawData` = '00020101021226730021COM.GUDANGVOUCHER.WWW011893600916300257613602154842111190000010303UME51450015ID.OR.GPNQR.WWW02154842111190000010303UME520448165303360540410005802ID5916Testing Merchant6015JAKARTA SELATAN61051224062450110000122lbpq0520240206100896lbpqxo2H0703A01630475F9', `ref_cashinExternalLogVaIdCreate` = 122
+WHERE `id` IS NULL</p><p>Filename: models/M_Global.php</p><p>Line Number: 141</p>	</div>
+</body>
+</html> {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:16:42.142343+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"88","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:16:42.340474+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:16:42.340532+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 367</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 153<br />
+			Function: update			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: updateQrDynamic			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1054</p><p>Unknown column 'ref_cashinExternalLogVaIdCreate' in 'field list'</p><p>UPDATE `cashin_dynamic_qris_mpm` SET `c_status` = 'Created', `c_rawData` = '00020101021226730021COM.GUDANGVOUCHER.WWW011893600916300257613602154842111190000010303UME51450015ID.OR.GPNQR.WWW02154842111190000010303UME520448165303360540410005802ID5916Testing Merchant6015JAKARTA SELATAN61051224062450110000123pfqz0520240206100898pfqzWhBM0703A0163043547', `ref_cashinExternalLogVaIdCreate` = 123
+WHERE `id` IS NULL</p><p>Filename: models/M_Global.php</p><p>Line Number: 153</p>	</div>
+</body>
+</html> {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:16:42.340906+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"89","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:16:42.514852+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:16:42.514910+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 367</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 153<br />
+			Function: update			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 367<br />
+			Function: updateQrDynamic			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Database Error</title>
+<style type="text/css">
+
+::selection { background-color: #E13300; color: white; }
+::-moz-selection { background-color: #E13300; color: white; }
+
+body {
+	background-color: #fff;
+	margin: 40px;
+	font: 13px/20px normal Helvetica, Arial, sans-serif;
+	color: #4F5155;
+}
+
+a {
+	color: #003399;
+	background-color: transparent;
+	font-weight: normal;
+}
+
+h1 {
+	color: #444;
+	background-color: transparent;
+	border-bottom: 1px solid #D0D0D0;
+	font-size: 19px;
+	font-weight: normal;
+	margin: 0 0 14px 0;
+	padding: 14px 15px 10px 15px;
+}
+
+code {
+	font-family: Consolas, Monaco, Courier New, Courier, monospace;
+	font-size: 12px;
+	background-color: #f9f9f9;
+	border: 1px solid #D0D0D0;
+	color: #002166;
+	display: block;
+	margin: 14px 0 14px 0;
+	padding: 12px 10px 12px 10px;
+}
+
+#container {
+	margin: 10px;
+	border: 1px solid #D0D0D0;
+	box-shadow: 0 0 8px #D0D0D0;
+}
+
+p {
+	margin: 12px 15px 12px 15px;
+}
+</style>
+</head>
+<body>
+	<div id="container">
+		<h1>A Database Error Occurred</h1>
+		<p>Error Number: 1054</p><p>Unknown column 'ref_cashinExternalLogVaIdCreate' in 'field list'</p><p>UPDATE `cashin_dynamic_qris_mpm` SET `c_status` = 'Created', `c_rawData` = '00020101021226730021COM.GUDANGVOUCHER.WWW011893600916300257613602154842111190000010303UME51450015ID.OR.GPNQR.WWW02154842111190000010303UME520448165303360540410005802ID5916Testing Merchant6015JAKARTA SELATAN61051224062450110000124zehw0520240206100900zehwL09N0703A016304E680', `ref_cashinExternalLogVaIdCreate` = 124
+WHERE `id` IS NULL</p><p>Filename: models/M_Global.php</p><p>Line Number: 153</p>	</div>
+</body>
+</html> {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:18:16.504168+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"88","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:18:16.690018+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:18:16.690078+07:00 [xx] {"responseDatetime":"2024-02-06 02:18:16","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:18:16","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 02:18:16","respondcode":"00","respondmsg":"Success","responddata":{"reference_label":"240206100902dpxaTosZ","bussiness_name":"Testing Merchant","amount":"1000","expired":"2024-03-01 23:19:00","data_qr":"MDAwMjAxMDEwMjEyMjY3MzAwMjFDT00uR1VEQU5HVk9VQ0hFUi5XV1cwMTE4OTM2MDA5MTYzMDAyNTc2MTM2MDIxNTQ4NDIxMTExOTAwMDAwMTAzMDNVTUU1MTQ1MDAxNUlELk9SLkdQTlFSLldXVzAyMTU0ODQyMTExMTkwMDAwMDEwMzAzVU1FNTIwNDQ4MTY1MzAzMzYwNTQwNDEwMDA1ODAySUQ1OTE2VGVzdGluZyBNZXJjaGFudDYwMTVKQUtBUlRBIFNFTEFUQU42MTA1MTIyNDA2MjQ1MDExMDAwMDEyNWRweGEwNTIwMjQwMjA2MTAwOTAyZHB4YVRvc1owNzAzQTAxNjMwNDc2RDQ="}},"responseLogId":125}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:18:16.690428+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"89","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:18:16.900180+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:18:16.900238+07:00 [xx] {"responseDatetime":"2024-02-06 02:18:16","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:18:16","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 02:18:16","respondcode":"00","respondmsg":"Success","responddata":{"reference_label":"240206100904zowqWJwC","bussiness_name":"Testing Merchant","amount":"1000","expired":"2024-03-01 23:19:00","data_qr":"MDAwMjAxMDEwMjEyMjY3MzAwMjFDT00uR1VEQU5HVk9VQ0hFUi5XV1cwMTE4OTM2MDA5MTYzMDAyNTc2MTM2MDIxNTQ4NDIxMTExOTAwMDAwMTAzMDNVTUU1MTQ1MDAxNUlELk9SLkdQTlFSLldXVzAyMTU0ODQyMTExMTkwMDAwMDEwMzAzVU1FNTIwNDQ4MTY1MzAzMzYwNTQwNDEwMDA1ODAySUQ1OTE2VGVzdGluZyBNZXJjaGFudDYwMTVKQUtBUlRBIFNFTEFUQU42MTA1MTIyNDA2MjQ1MDExMDAwMDEyNnpvd3EwNTIwMjQwMjA2MTAwOTA0em93cVdKd0MwNzAzQTAxNjMwNDBCREM="}},"responseLogId":126}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:17.599303+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:17.619986+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:17.620030+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 374</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 374<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicQrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 02:19:17","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:17.721329+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:17.922876+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:17.922932+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:17","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:17","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:17","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":127}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:17.923296+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:18.097212+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:18.097264+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:18","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:18","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:18","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":128}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:18.097649+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:18.271348+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:18.271413+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:18","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:18","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:18","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":129}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:18.271524+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:18.803848+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:18.803902+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:18","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:18","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:18","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":130}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:18.804013+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:18.971498+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:18.971553+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:18","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:18","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:18","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":131}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:18.971662+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:19.139327+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:19.139407+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:19","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:19","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":132}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:19.139523+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"16","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:19.306529+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '16', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:19.306587+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:19","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:19","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":133}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '16', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:19.306745+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:19.480431+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:19.480488+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:19","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:19","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":134}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:19.480606+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"18","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:19.662051+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '18', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:19.662104+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:19","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:19","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":135}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '18', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:19.662210+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:19.845530+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:19.845586+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:19","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:19","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":136}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:19.845695+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"20","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.007043+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '20', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.007099+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:19","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":137}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '20', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.007210+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"21","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.186949+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '21', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.187009+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:20","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":138}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '21', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.187123+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"22","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.354427+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '22', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.354496+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:20","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":139}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '22', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.354620+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"23","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.525001+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '23', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.525053+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:20","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":140}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '23', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.525164+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"24","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.689978+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '24', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.690036+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:20","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":141}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '24', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.690147+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"25","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:20.857094+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '25', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:20.857152+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:20","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:20","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:20","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":142}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '25', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:20.857266+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"26","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.025577+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '26', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.025633+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":143}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '26', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.025753+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"27","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.186956+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '27', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.187016+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":144}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '27', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.187156+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"28","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.348848+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '28', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.348905+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":145}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '28', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.349016+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"29","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.515375+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '29', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.515436+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":146}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '29', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.515545+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"30","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.677494+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '30', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.677550+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":147}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '30', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.677660+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"31","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:21.839403+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '31', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:21.839461+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:21","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":148}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '31', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:21.839573+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"32","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.001727+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '32', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.001781+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:21","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:21","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":149}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '32', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.001889+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"33","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.168917+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '33', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.168976+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":150}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '33', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.169087+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"34","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.336276+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '34', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.336333+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":151}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '34', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.336455+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"35","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.504480+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '35', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.504532+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":152}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '35', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.504640+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"36","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.665930+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '36', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.665987+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":153}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '36', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.666098+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"37","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.827152+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '37', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.827217+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":154}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '37', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.827333+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"38","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:22.994695+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '38', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:22.994757+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:22","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:22","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:22","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":155}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '38', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:22.994890+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"39","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.162768+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '39', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.162827+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":156}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '39', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.162937+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"40","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.330639+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '40', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.330696+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":157}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '40', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.330820+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"41","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.491727+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '41', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.491785+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":158}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '41', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.491897+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"42","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.659865+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '42', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.659921+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":159}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '42', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.660028+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"43","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.821299+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '43', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.821353+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":160}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '43', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.821473+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"44","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:23.982928+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '44', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:23.982988+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:23","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:23","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:23","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":161}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '44', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:23.983099+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"45","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.150820+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '45', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.150884+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":162}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '45', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.151018+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"46","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.317923+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '46', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.317980+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":163}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '46', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.318093+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"47","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.480084+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '47', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.480141+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":164}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '47', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.480253+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"48","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.641848+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '48', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.641905+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":165}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '48', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.642017+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"52","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.802753+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '52', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.802808+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":166}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '52', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.802920+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"53","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:24.971002+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '53', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:24.971059+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:24","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:24","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:24","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":167}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '53', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:24.971171+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"54","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:25.150481+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '54', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:25.150539+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:25","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:25","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:25","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":168}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '54', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:25.150681+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"67","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:25.317951+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '67', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:25.318010+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:25","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:25","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:25","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":169}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '67', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:25.318121+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"68","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:25.486074+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '68', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:25.486131+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:25","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:25","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:25","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":170}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '68', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:19:25.486239+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"69","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:19:25.647652+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '69', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:19:25.647705+07:00 [xx] {"responseDatetime":"2024-02-06 02:19:25","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:19:25","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:19:25","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":171}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '69', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:26:01.739534+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_qris_mpm","msgInfo":{"ref_cashinDynamicQrisMpmId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:26:02.158456+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:26:02.158514+07:00 [xx] {"responseDatetime":"2024-02-06 02:26:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:26:02","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:26:02","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":173}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '9', 'merchantId': '1231'}}
+================
+

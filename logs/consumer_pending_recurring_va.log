@@ -1,0 +1,22 @@
+ [*] 2024-02-06 01:55:32.125609+07:00 Connecting to server ... 
+ [*] 2024-02-06 01:55:32.132221+07:00 Waiting for messages.
+ [x] Received 2024-02-06 01:55:32.133539+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"1","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:55:33.415857+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '1', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:55:33.415917+07:00 [xx] {"responseDatetime":"2024-02-06 01:55:33","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:55:33","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:55:33","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206015532YWk1","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","va_display_name":"User 1","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1123-1182"}},"responseLogId":87}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '1', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:55:33.416036+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"2","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:55:34.996413+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '2', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:55:34.996470+07:00 [xx] {"responseDatetime":"2024-02-06 01:55:34","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:55:34","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:55:34","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206015533T9hf","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","va_display_name":"User 1","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1123-1166"}},"responseLogId":88}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '2', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:56:42.587223+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"1","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:56:43.612109+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '1', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:56:43.612164+07:00 [xx] {"responseDatetime":"2024-02-06 01:56:43","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:56:43","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:56:43","respondcode":"01","respondmsg":"Failed, VA Number is in use."},"responseLogId":89}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '1', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:56:43.612553+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"2","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:56:44.630178+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '2', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:56:44.630235+07:00 [xx] {"responseDatetime":"2024-02-06 01:56:44","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:56:44","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:56:44","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206015643LzaP","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","va_display_name":"User 1","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1123-1165"}},"responseLogId":90}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '2', 'merchantId': '1231'}}
+================
+

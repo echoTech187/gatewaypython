@@ -1,0 +1,4347 @@
+ [*] 2024-02-06 01:17:43.680155+07:00 Connecting to server ... 
+ [*] 2024-02-06 01:17:43.686186+07:00 Waiting for messages.
+ [x] Received 2024-02-06 01:17:43.687702+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:45.495288+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:45.495343+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:45","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:45\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:45\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011744hcga\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":34}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:45.495478+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:47.102814+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:47.102884+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:47","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:47\",\"responseCode\":\"FAILED\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:47\",\"respondcode\":\"02\",\"respondmsg\":\"Invalid Parameters, Channel not found\"},\"responseLogId\":35}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:47.103017+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:48.014814+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:48.014867+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:48","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:48\",\"responseCode\":\"FAILED\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:47\",\"respondcode\":\"02\",\"respondmsg\":\"Invalid Parameters, Channel not found\"},\"responseLogId\":36}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:48.014977+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:48.951273+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:48.951330+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:48","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:48\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:48\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011748RORS\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":37}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:48.951470+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:49.863605+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:49.863662+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:49","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:49\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:49\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011749Dy8o\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":38}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:49.863797+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:51.166002+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:51.166056+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:51","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:51\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:51\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011750XILW\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":39}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:51.166185+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:52.078201+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:52.078256+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:52","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:52\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:52\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011751bpm8\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":40}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:52.078401+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:53.014090+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:53.014147+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:53","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:53\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:52\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011752M9Ji\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":41}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:53.014257+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:53.902498+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:53.902553+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:53","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:53\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:53\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011753fW0h\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":42}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:53.902662+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:54.791225+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:54.791282+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:54","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:54\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:54\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA240206011753iEC6\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":43}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:54.791425+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:55.666726+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:55.666782+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:55","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:55\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:55\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA2402060117547JcD\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"10000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":44}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:17:55.666926+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:17:56.549431+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:17:56.549487+07:00 [xx] {"responseDatetime":"2024-02-06 01:17:56","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"responseDatetime\":\"2024-02-06 01:17:56\",\"responseCode\":\"SUCCESS\",\"responseDetail\":{\"respondtime\":\"2024-02-06 01:17:56\",\"respondcode\":\"00\",\"respondmsg\":\"Success\",\"responddata\":{\"custom\":\"VA2402060117558WfB\",\"gv_connect_key\":\"GV25540391636027606\",\"channel\":\"VA_BNI\",\"bill_no\":\"8558-1515-0255-4039\",\"amount\":\"11000\",\"datetime_expired\":\"2024-02-05 23:19:00\"}},\"responseLogId\":45}"} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:47.425204+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:47.446941+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:47.446991+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:47.602248+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:47.623138+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:47.623190+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:47.778265+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:47.801032+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:47.801078+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:47.896167+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:47.917012+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:47.917055+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.014128+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.035013+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.035057+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.133176+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.154587+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.154633+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.254122+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.275184+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.275228+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.374101+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.396009+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.396051+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.494156+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.515140+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.515182+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.616127+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.639000+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.639045+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.735128+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.757133+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.757181+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:33:48.853183+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:33:48.873434+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:33:48.873484+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to undefined method Lib_validatelist::response_list()</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:07.794145+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:07.814222+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:07.814267+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:07","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:07.913083+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:07.936994+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:07.937034+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:07","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.033124+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.054029+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.054073+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.151326+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.172047+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.172095+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.270159+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.291537+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.291580+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.387294+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.409380+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.409438+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.511122+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.531952+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.532002+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.629142+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.650010+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.650055+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.747182+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.770963+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.771009+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.865140+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:08.886055+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:08.886100+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:08","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:08.985104+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:09.007105+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:09.007150+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:09","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:34:09.102165+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:34:09.122231+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:34:09.122284+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: cashinExternalId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: externalResponseDecode</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 136</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 136<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:34:09","responseCode":"SUCCESS","responseDetail":null} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:51.634227+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:53.122699+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:53.122754+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:53.123447+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:54.049419+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:54.049471+07:00 [xx] {"responseDatetime":"2024-02-06 01:36:54","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:36:54","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:36:54","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":47}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:54.049579+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:55.336879+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:55.336934+07:00 [xx] {"responseDatetime":"2024-02-06 01:36:55","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:36:55","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:36:55","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":48}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:55.337041+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:56.224379+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:56.224446+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:56.224561+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:57.121566+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:57.121618+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:57.121731+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:36:58.405750+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:36:58.405814+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:36:58.405927+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:00.277355+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:00.277420+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:00.277536+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:01.151824+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:01.151878+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:01.151990+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:02.056062+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:02.056118+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:02.056230+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:03.929384+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:03.929457+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:03.929571+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:04.828042+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:04.828099+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:04.828209+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:05.701963+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:05.702016+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Pending::$M_Va</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:272)</p>
+<p>Filename: core/Common.php</p>
+<p>Line Number: 571</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function updateVaDynamic() on null</p>
+<p>Filename: /var/www/html/application/controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+		
+	
+
+</div> {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [*] 2024-02-06 01:37:13.949633+07:00 Connecting to server ... 
+ [*] 2024-02-06 01:37:13.959017+07:00 Waiting for messages.
+ [*] 2024-02-06 01:37:18.516914+07:00 Connecting to server ... 
+ [*] 2024-02-06 01:37:18.523312+07:00 Waiting for messages.
+ [x] Received 2024-02-06 01:37:51.323209+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:52.219744+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:52.219825+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:52","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:52","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:52","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013751ntRL","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":58}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:52.220678+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:53.090944+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:53.091001+07:00 [xx] {"responseDatetime":"2024-02-06 01:37:53","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:53","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:37:53","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":59}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:53.091113+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:53.977024+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:53.977082+07:00 [xx] {"responseDatetime":"2024-02-06 01:37:53","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:53","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:37:53","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":60}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:53.977194+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:54.853236+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:54.853293+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:54","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:54","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:54","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013754wqUz","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":61}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:54.853421+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:55.727231+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:55.727288+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:55","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:55","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:55","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013754i6QX","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":62}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:55.727417+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:56.613410+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:56.613466+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:56","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:56","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:56","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA2402060137550j2E","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":63}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:56.613580+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:58.493417+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:58.493470+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:58","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:58","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:58","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013757fEmL","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":64}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:58.493581+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:37:59.361564+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:37:59.361618+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:37:59","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:37:59","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:37:59","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013758Ct3w","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":65}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:37:59.361730+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:38:00.241245+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:38:00.241298+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:38:00","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:38:00","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:38:00","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013759VPgv","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":66}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:38:00.241424+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:38:01.115668+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:38:01.115721+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:38:01","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:38:01","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:38:01","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013800d5YG","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":67}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:38:01.115842+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:38:01.984550+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:38:01.984606+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:38:01","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:38:01","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:38:01","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA2402060138013MHc","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":68}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:38:01.984719+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:38:02.876487+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:38:02.876543+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: idRequest2</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 122</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 122<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:38:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:38:02","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:38:02","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013802D5Ck","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"11000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":69}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:24.600187+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"6","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:25.612927+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:25.612981+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:25","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:25","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:25","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013924dkqa","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":70}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '6', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:25.613569+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:26.583290+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:26.583351+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:26","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:26","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:39:26","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":71}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:26.583481+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:27.477954+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:27.478012+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:27","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:27","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:39:27","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":72}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:27.478122+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"9","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:28.421806+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:28.421861+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:28","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:28","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:28","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013927rfB0","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":73}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '9', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:28.421974+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"10","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:29.298291+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:29.298366+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:29","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:29","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:29","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013928Lcia","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":74}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '10', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:29.298551+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"11","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:30.187134+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:30.187190+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:30","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:30","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:30","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013929wJ9B","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":75}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '11', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:30.187302+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"12","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:31.104254+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:31.104311+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:31","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:31","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:31","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013930fHIH","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":76}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '12', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:31.104432+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"13","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:32.010580+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:32.010637+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:32","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:32","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:31","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013931iztb","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":77}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '13', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:32.010757+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"14","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:32.910835+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:32.910892+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:32","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:32","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:32","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013932RaHF","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":78}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '14', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:32.911005+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"15","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:33.798378+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:33.798445+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:33","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:33","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:33","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013932W80e","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":79}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '15', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:33.798555+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"17","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:34.686953+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:34.687012+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:34","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:34","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:34","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013933i8h6","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":80}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '17', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:39:34.687123+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"19","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:39:35.569069+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:39:35.569127+07:00 [xx] {"responseDatetime":"2024-02-06 01:39:35","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:39:35","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:39:35","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206013934G9aF","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"11000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":81}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '19', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:09.768227+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"2","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:09.826277+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '2', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:09.826334+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:09","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:09","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '2', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:09.895209+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"3","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:09.950594+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '3', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:09.950645+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:09","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:09","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '3', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:10.017188+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"4","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:10.074839+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '4', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:10.074900+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:10","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:10","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '4', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:10.141204+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"5","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:11.087785+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '5', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:11.087842+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:11","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:11","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:47:11","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206014710sq18","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","bill_no":"8558-1515-0255-4039","amount":"10000","datetime_expired":"2024-02-05 23:19:00"}},"responseLogId":82}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '5', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:11.088213+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:11.992598+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:11.992655+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:11","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:11","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:47:11","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":83}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:47:11.992796+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:47:12.862075+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:47:12.862134+07:00 [xx] {"responseDatetime":"2024-02-06 01:47:12","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:47:12","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:47:12","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":84}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:49:13.189266+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"2","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:49:13.247850+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '2', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:49:13.247906+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: responseLogId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 128</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 128<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:49:13","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:49:13","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '2', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:49:13.310252+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"3","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:49:13.367474+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '3', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:49:13.367530+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: responseLogId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 128</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 128<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:49:13","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:49:13","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '3', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:49:13.432126+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"4","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:49:13.489913+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '4', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:49:13.489962+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: responseLogId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 128</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 128<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 01:49:13","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:49:13","responseCode":"GVCONNECT_LIST_CHANNEL_NOT_FOUND","responseDetail":[]}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '4', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:49:13.557179+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"7","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:49:14.448346+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:49:14.448416+07:00 [xx] {"responseDatetime":"2024-02-06 01:49:14","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:49:14","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:49:14","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":85}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '7', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 01:49:14.448783+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"8","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 01:49:15.322872+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 01:49:15.322928+07:00 [xx] {"responseDatetime":"2024-02-06 01:49:15","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:49:15","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 01:49:15","respondcode":"02","respondmsg":"Invalid Parameters, Channel not found"},"responseLogId":86}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '8', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:12:44.027290+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicQrisMpmId":"88","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:12:44.050914+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:12:44.050967+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 58</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 58<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 02:12:44","responseCode":"VA_DYNAMIC_NOT_FOUND","responseDetail":[]} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '88', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-02-06 02:12:44.149323+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicQrisMpmId":"89","merchantId":"1231"}}'
+ [Get Response Code] 2024-02-06 02:12:44.170829+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+ [Get Full Response] 2024-02-06 02:12:44.170884+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinDynamicVaId</p>
+<p>Filename: controllers/Pending.php</p>
+<p>Line Number: 58</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Pending.php<br />
+			Line: 58<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: dynamicVa_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-06 02:12:44","responseCode":"VA_DYNAMIC_NOT_FOUND","responseDetail":[]} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '89', 'merchantId': '1231'}}
+================
+

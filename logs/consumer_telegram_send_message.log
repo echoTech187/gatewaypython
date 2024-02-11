@@ -1,0 +1,125 @@
+ [*] 2024-02-05 22:51:27.788018+07:00 Connecting to server ... 
+ [*] 2024-02-05 22:51:27.794248+07:00 Waiting for messages.
+ [x] Received 2024-02-05 22:51:42.426847+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"halo test ini"}}'
+ [Get Response Code] 2024-02-05 22:51:43.326299+07:00 [xx] 200
+ [Get Full Response] 2024-02-05 22:51:43.326353+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined property: Telegram::$responseMessage</p>
+<p>Filename: controllers/Telegram.php</p>
+<p>Line Number: 83</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Telegram.php<br />
+			Line: 83<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: sendMessage_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-05 22:51:43","responseCode":"REQUEST_FAILED","responseMessage":null,"responseDetail":[]}
+================
+
+ [x] Received 2024-02-05 22:52:38.107156+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"halo test ini"}}'
+ [Get Response Code] 2024-02-05 22:52:38.920639+07:00 [xx] 200
+ [Get Full Response] 2024-02-05 22:52:38.920696+07:00 [xx] {"responseDatetime":"2024-02-05 22:52:38","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":"{\"ok\":true,\"result\":{\"message_id\":81483,\"from\":{\"id\":2091417661,\"is_bot\":true,\"first_name\":\"GV Notification System\",\"username\":\"GVNotifSystem_bot\"},\"chat\":{\"id\":755697500,\"first_name\":\"Septian\",\"last_name\":\"Mulyana\",\"type\":\"private\"},\"date\":1707148358,\"text\":\"halo test ini\"}}"}
+================
+
+ [x] Received 2024-02-05 22:52:53.093170+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"halo test ini"}}'
+ [Get Response Code] 2024-02-05 22:52:53.932989+07:00 [xx] 200
+ [Get Full Response] 2024-02-05 22:52:53.933044+07:00 [xx] {"responseDatetime":"2024-02-05 22:52:53","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":true,"result":{"message_id":81484,"from":{"id":2091417661,"is_bot":true,"first_name":"GV Notification System","username":"GVNotifSystem_bot"},"chat":{"id":755697500,"first_name":"Septian","last_name":"Mulyana","type":"private"},"date":1707148373,"text":"halo test ini"}}}
+================
+
+ [*] 2024-02-05 22:54:42.276003+07:00 Connecting to server ... 
+ [*] 2024-02-05 22:54:42.282598+07:00 Waiting for messages.
+ [x] Received 2024-02-05 22:54:47.823277+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"halo test ini"}}'
+ [Get Response Code] 2024-02-05 22:54:48.628566+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'halo test ini'}}
+ [Get Full Response] 2024-02-05 22:54:48.628623+07:00 [xx] {"responseDatetime":"2024-02-05 22:54:48","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":true,"result":{"message_id":81485,"from":{"id":2091417661,"is_bot":true,"first_name":"GV Notification System","username":"GVNotifSystem_bot"},"chat":{"id":755697500,"first_name":"Septian","last_name":"Mulyana","type":"private"},"date":1707148488,"text":"halo test ini"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'halo test ini'}}
+================
+
+ [*] 2024-02-05 22:59:48.901577+07:00 Connecting to server ... 
+ [*] 2024-02-05 22:59:48.907798+07:00 Waiting for messages.
+ [x] Received 2024-02-05 23:29:09.952274+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"Download Report, Still Pending > 10 Minute | Partner: 1231 [ Gidi Dev 1 ] | Datetime Create: 2024-01-28 19:04:54 | Type Download: Mutation | Request Id: 1"}}'
+ [Get Response Code] 2024-02-05 23:29:10.875866+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'Download Report, Still Pending > 10 Minute | Partner: 1231 [ Gidi Dev 1 ] | Datetime Create: 2024-01-28 19:04:54 | Type Download: Mutation | Request Id: 1'}}
+ [Get Full Response] 2024-02-05 23:29:10.875925+07:00 [xx] {"responseDatetime":"2024-02-05 23:29:10","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":true,"result":{"message_id":81486,"from":{"id":2091417661,"is_bot":true,"first_name":"GV Notification System","username":"GVNotifSystem_bot"},"chat":{"id":755697500,"first_name":"Septian","last_name":"Mulyana","type":"private"},"date":1707150550,"text":"Download Report, Still Pending > 10 Minute | Partner: 1231 [ Gidi Dev 1 ] | Datetime Create: 2024-01-28 19:04:54 | Type Download: Mutation | Request Id: 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'Download Report, Still Pending > 10 Minute | Partner: 1231 [ Gidi Dev 1 ] | Datetime Create: 2024-01-28 19:04:54 | Type Download: Mutation | Request Id: 1'}}
+================
+
+ [x] Received 2024-02-06 00:07:46.723242+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:07:47.332128+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:07:47.332190+07:00 [xx] {"responseDatetime":"2024-02-06 00:07:47","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:09:37.691211+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:09:38.258093+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:09:38.258154+07:00 [xx] {"responseDatetime":"2024-02-06 00:09:38","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:09:53.430175+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:09:53.983871+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:09:53.983931+07:00 [xx] {"responseDatetime":"2024-02-06 00:09:53","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:10:06.030259+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:10:06.586194+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:10:06.586254+07:00 [xx] {"responseDatetime":"2024-02-06 00:10:06","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:10:58.613358+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:10:59.248789+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:10:59.248879+07:00 [xx] {"responseDatetime":"2024-02-06 00:10:59","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:13:10.563339+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:13:11.139580+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:13:11.139639+07:00 [xx] {"responseDatetime":"2024-02-06 00:13:11","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":404,"description":"Not Found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:14:37.279303+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:14:38.120383+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:14:38.120456+07:00 [xx] {"responseDatetime":"2024-02-06 00:14:38","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":true,"result":{"message_id":81487,"from":{"id":2091417661,"is_bot":true,"first_name":"GV Notification System","username":"GVNotifSystem_bot"},"chat":{"id":755697500,"first_name":"Septian","last_name":"Mulyana","type":"private"},"date":1707153277,"text":"coba aja lagi 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:14:53.618155+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:14:58.440637+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:14:58.440695+07:00 [xx] {"responseDatetime":"2024-02-06 00:14:58","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":false,"error_code":400,"description":"Bad Request: chat not found"}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 00:15:33.306255+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 00:15:34.242467+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 00:15:34.242522+07:00 [xx] {"responseDatetime":"2024-02-06 00:15:34","responseCode":"SUCCESS","responseMessage":"Success","responseDetail":{"ok":true,"result":{"message_id":2,"from":{"id":6923411457,"is_bot":true,"first_name":"Gid General Notification","username":"GidGeneralNotification_bot"},"chat":{"id":6353329907,"first_name":"Ian","type":"private"},"date":1707153334,"text":"coba aja lagi 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
+ [x] Received 2024-02-06 02:05:20.436302+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba aja lagi 1","bot_option":""}}'
+ [Get Response Code] 2024-02-06 02:05:21.217097+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-06 02:05:21.217157+07:00 [xx] {"responseDatetime":"2024-02-06 02:05:21","responseCode":"SUCCESS","responseDetail":{"ok":true,"result":{"message_id":3,"from":{"id":6923411457,"is_bot":true,"first_name":"Gid General Notification","username":"GidGeneralNotification_bot"},"chat":{"id":6353329907,"first_name":"Ian","type":"private"},"date":1707159921,"text":"coba aja lagi 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
+================
+
