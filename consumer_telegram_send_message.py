@@ -21,6 +21,9 @@ queue_name = "queue_telegram_send_message"
 
 stage_program = os.environ['stage_program']
 
+internal_url_hit = os.environ['internal_url_hit']
+external_url_hit = os.environ['external_url_hit']
+
 #print("get env: %s %s %s %s" % (host_name, pika_user, pika_pass, queue_name), flush=True)
 
 print(' [*] %s Connecting to server ... ' % datetime.datetime.now(JakartaTz), flush=True)
@@ -55,7 +58,7 @@ def callback(ch, method, properties, body):
                 'Content-Type': 'application/json'
             } 
             
-            response = requests.request("POST", "http://127.0.0.1:8086/Telegram/sendMessage.php", headers=headers, data=payload)
+            response = requests.request("POST", internal_url_hit+"/Telegram/sendMessage.php", headers=headers, data=payload)
             
             print(" [Get Response Code] %s [xx] %s %s" % (datetime.datetime.now(JakartaTz), response.status_code, data), flush=True)
             print(" [Get Full Response] %s [xx] %s %s" % (datetime.datetime.now(JakartaTz), response.text, data), flush=True)

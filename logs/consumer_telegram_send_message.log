@@ -123,3 +123,8 @@
  [Get Full Response] 2024-02-06 02:05:21.217157+07:00 [xx] {"responseDatetime":"2024-02-06 02:05:21","responseCode":"SUCCESS","responseDetail":{"ok":true,"result":{"message_id":3,"from":{"id":6923411457,"is_bot":true,"first_name":"Gid General Notification","username":"GidGeneralNotification_bot"},"chat":{"id":6353329907,"first_name":"Ian","type":"private"},"date":1707159921,"text":"coba aja lagi 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba aja lagi 1', 'bot_option': ''}}
 ================
 
+ [x] Received 2024-02-11 22:59:12.588423+07:00 [xx] b'{"msgType":"consumer_telegram_send_message","msgInfo":{"info_text":"coba ya bro 1","bot_option":""}}'
+ [Get Response Code] 2024-02-11 22:59:14.061299+07:00 [xx] 200 {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba ya bro 1', 'bot_option': ''}}
+ [Get Full Response] 2024-02-11 22:59:14.061357+07:00 [xx] {"responseDatetime":"2024-02-11 22:59:14","responseCode":"SUCCESS","responseDetail":{"ok":true,"result":{"message_id":4,"from":{"id":6923411457,"is_bot":true,"first_name":"Gid General Notification","username":"GidGeneralNotification_bot"},"chat":{"id":6353329907,"first_name":"Ian","type":"private"},"date":1707667153,"text":"coba ya bro 1"}}} {'msgType': 'consumer_telegram_send_message', 'msgInfo': {'info_text': 'coba ya bro 1', 'bot_option': ''}}
+================
+
