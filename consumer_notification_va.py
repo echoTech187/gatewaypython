@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 from pathlib import Path
 
 class RabbitMQConsumerThread(threading.Thread):
-    def __init__(self, thread_id, host_name, host_port, pika_user, pika_pass, queue_name, max_retries, stage_program):
+    def __init__(self, thread_id, host_name, host_port, pika_user, pika_pass, queue_name, max_retries, stage_program, internal_url_hit, external_url_hit):
         threading.Thread.__init__(self)
         self.thread_id = thread_id
         self.host_name = host_name
@@ -20,6 +20,8 @@ class RabbitMQConsumerThread(threading.Thread):
         self.queue_name = queue_name
         self.max_retries = max_retries
         self.stage_program = stage_program
+        self.internal_url_hit = internal_url_hit
+        self.external_url_hit = external_url_hit
 
     def run(self):
         JakartaTz = pytz.timezone("Asia/Jakarta")
@@ -48,7 +50,7 @@ class RabbitMQConsumerThread(threading.Thread):
                         'Content-Type': 'application/json'
                     }
 
-                    response = requests.request("POST", "http://127.0.0.1:8086/Notification/Va.php", headers=headers, data=payload)
+                    response = requests.request("POST", internal_url_hit+"/Notification/Va", headers=headers, data=payload)
 
                     print(f"[Get Response Code] {datetime.datetime.now(JakartaTz)} [xx] {response.status_code} [xx] {data} (Thread {self.thread_id})", flush=True)
                     print(f"[Get Full Response] {datetime.datetime.now(JakartaTz)} [xx] {response.text} [xx] {data} (Thread {self.thread_id})", flush=True)
@@ -99,6 +101,8 @@ pika_pass = os.environ['pika_pass']
 queue_name = "queue_notification_va"
 max_retries = 3
 stage_program = os.environ['stage_program']
+internal_url_hit = os.environ['internal_url_hit']
+external_url_hit = os.environ['external_url_hit']
 
 # Number of threads
 num_threads = 10  # Set the number of threads you want
@@ -106,7 +110,7 @@ num_threads = 10  # Set the number of threads you want
 # Create and start threads
 threads = []
 for i in range(num_threads):
-    thread = RabbitMQConsumerThread(i + 1, host_name, host_port, pika_user, pika_pass, queue_name, max_retries, stage_program)
+    thread = RabbitMQConsumerThread(i + 1, host_name, host_port, pika_user, pika_pass, queue_name, max_retries, stage_program, internal_url_hit, external_url_hit)
     thread.start()
     threads.append(thread)
 

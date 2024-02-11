@@ -1637,3 +1637,13 @@ p {
 [Get Full Response] 2024-02-11 21:49:42.971353+07:00 [xx] {"responseDatetime":"2024-02-11 21:49:42","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '11', 'merchantId': '1231'}} (Thread 1)
 ================ (Thread {self.thread_id})
 
+[x] Received 2024-02-11 23:16:46.668315+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"11","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-11 23:16:46.722830+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '11', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-11 23:16:46.722889+07:00 [xx] {"responseDatetime":"2024-02-11 23:16:46","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '11', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-11 23:17:06.176287+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"1421","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-11 23:17:06.196670+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1421', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-11 23:17:06.196727+07:00 [xx] {"responseDatetime":"2024-02-11 23:17:06","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1421', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
