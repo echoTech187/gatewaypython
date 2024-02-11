@@ -58,7 +58,7 @@ def callback(ch, method, properties, body):
                 'Content-Type': 'application/json'
             } 
             
-            response = requests.request("POST", +"/Telegram/sendMessage", headers=headers, data=payload)
+            response = requests.request("POST", internal_url_hit+"/Telegram/sendMessage", headers=headers, data=payload)
             
             print(" [Get Response Code] %s [xx] %s %s" % (datetime.datetime.now(JakartaTz), response.status_code, data), flush=True)
             print(" [Get Full Response] %s [xx] %s %s" % (datetime.datetime.now(JakartaTz), response.text, data), flush=True)
