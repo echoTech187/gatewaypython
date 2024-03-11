@@ -1892,3 +1892,456 @@ WHERE `id` = 15</p><p>Filename: models/M_Global.php</p><p>Line Number: 170</p>	<
 [Get Full Response] 2024-02-11 23:17:39.107112+07:00 [xx] {"responseDatetime":"2024-02-11 23:17:39","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240127_00000024","transactionId":"1707074048816000","datetimePayment":"2024-01-27 14:04:48","amount":3000,"mdr":"0.90","fee":27,"isSettlementRealtime":"0","settlementDate":"2024-01-29 18:00:00","signature":"f525887123e10dc20bd81399a40aedd49012e1da09d1cc7313c079756113c9ba"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/Rabbitmq\/Qris","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"}} (Thread 9)
 ================ (Thread {self.thread_id})
 
+[x] Received 2024-02-12 12:17:35.628317+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":30,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 12:17:35.682261+07:00 [xx] 200 (Thread 1)
+[Get Full Response] 2024-02-12 12:17:35.682314+07:00 [xx] {"responseDatetime":"2024-02-12 12:17:35","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Static","invoiceNo":"QRIS_MPM_240212_00000030","transactionId":null,"datetimePayment":"2024-02-12 12:17:35","amount":2000,"mdr":"0.90","fee":18,"isSettlementRealtime":"0","settlementDate":"2024-02-14 18:00:00","signature":"163aa6231d551927e994fc04c10007ea05fe8074b05bd965694c64ebf888c16b"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/Rabbitmq\/Qris","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 12:29:40.682335+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":31,"merchantId":"1231"}}' (Thread 8)
+[Get Response Code] 2024-02-12 12:29:40.756580+07:00 [xx] 200 (Thread 8)
+[Get Full Response] 2024-02-12 12:29:40.756632+07:00 [xx] {"responseDatetime":"2024-02-12 12:29:40","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240212_00000031","transactionId":"1707715764874000","datetimePayment":"2024-02-12 12:29:40","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":"0","settlementDate":"2024-02-14 18:00:00","signature":"dcc443f35b150050d41fa33c05e36c67f0b7c2d600d587a2bba7752758d348a6"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/Rabbitmq\/Qris","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"}} (Thread 8)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 15:16:53.852169+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"sda","merchantId":"1231"}}' (Thread 3)
+[Get Response Code] 2024-02-12 15:16:53.872255+07:00 [xx] 200 (Thread 3)
+[Get Full Response] 2024-02-12 15:16:53.872305+07:00 [xx] {"responseDatetime":"2024-02-12 15:16:53","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} (Thread 3)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 10:21:02.528337+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"16","merchantId":"1231"}}' (Thread 10)
+[Get Response Code] 2024-02-16 10:21:02.549980+07:00 [xx] 200 (Thread 10)
+[Get Full Response] 2024-02-16 10:21:02.550051+07:00 [xx] {"responseDatetime":"2024-02-16 10:21:02","responseCode":"QRIS_DYNAMIC_NOT_FOUND","responseDetail":[]} (Thread 10)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:02:54.220297+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"16"}}' (Thread 2)
+[Get Response Code] 2024-02-16 11:02:54.240617+07:00 [xx] 200 (Thread 2)
+[Get Full Response] 2024-02-16 11:02:54.240663+07:00 [xx] {"responseDatetime":"2024-02-16 11:02:54","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 2)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:05:52.573266+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"16"}}' (Thread 4)
+[Get Response Code] 2024-02-16 11:05:52.593465+07:00 [xx] 200 (Thread 4)
+[Get Full Response] 2024-02-16 11:05:52.593509+07:00 [xx] {"responseDatetime":"2024-02-16 11:05:52","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 4)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:07:05.773249+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"16"}}' (Thread 5)
+[Get Response Code] 2024-02-16 11:07:05.792997+07:00 [xx] 200 (Thread 5)
+[Get Full Response] 2024-02-16 11:07:05.793050+07:00 [xx] {"responseDatetime":"2024-02-16 11:07:05","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 5)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:11:49.940307+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"29"}}' (Thread 9)
+[Get Response Code] 2024-02-16 11:11:49.961001+07:00 [xx] 200 (Thread 9)
+[Get Full Response] 2024-02-16 11:11:49.961057+07:00 [xx] {"responseDatetime":"2024-02-16 11:11:49","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 9)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:11:56.041278+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"28"}}' (Thread 1)
+[Get Response Code] 2024-02-16 11:11:56.061549+07:00 [xx] 200 (Thread 1)
+[Get Full Response] 2024-02-16 11:11:56.061603+07:00 [xx] {"responseDatetime":"2024-02-16 11:11:56","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 12:49:04.647317+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"31"}}' (Thread 8)
+[Get Response Code] 2024-02-16 12:49:04.667259+07:00 [xx] 200 (Thread 8)
+[Get Full Response] 2024-02-16 12:49:04.667309+07:00 [xx] {"responseDatetime":"2024-02-16 12:49:04","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 8)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-17 01:21:54.696217+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"1231","merchantId":"31"}}' (Thread 3)
+[Get Response Code] 2024-02-17 01:21:54.715868+07:00 [xx] 200 (Thread 3)
+[Get Full Response] 2024-02-17 01:21:54.715914+07:00 [xx] {"responseDatetime":"2024-02-17 01:21:54","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} (Thread 3)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-20 18:26:14.837256+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":32,"merchantId":"1231"}}' (Thread 10)
+[Get Response Code] 2024-02-20 18:26:14.892265+07:00 [xx] 200 (Thread 10)
+[Get Full Response] 2024-02-20 18:26:14.892319+07:00 [xx] {"responseDatetime":"2024-02-20 18:26:14","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":"0","settlementDate":"2024-02-22 18:00:00","signature":"e0c10c31ec3bd8c9e8f9872568bd7d23ee5e0261d33db27c1d5b40a2d7da85f3"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/Rabbitmq\/Qris","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"}} (Thread 10)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:03:56.121199+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 2)
+[Get Response Code] 2024-02-28 05:03:56.143605+07:00 [xx] 200 (Thread 2)
+[Get Full Response] 2024-02-28 05:03:56.143655+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinPaymentQrisMpmId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 54</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 54<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-28 05:03:56","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} (Thread 2)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:05:11.182164+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 4)
+[Get Response Code] 2024-02-28 05:05:11.241991+07:00 [xx] 200 (Thread 4)
+[Get Full Response] 2024-02-28 05:05:11.242037+07:00 [xx] {"responseDatetime":"2024-02-28 05:05:11","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/GetSampleNotification\/Qris","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"}} (Thread 4)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:06:26.205254+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 5)
+[Get Response Code] 2024-02-28 05:06:26.258161+07:00 [xx] 200 (Thread 5)
+[Get Full Response] 2024-02-28 05:06:26.258209+07:00 [xx] {"responseDatetime":"2024-02-28 05:06:26","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/GetSampleNotification\/QrisMpm","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} (Thread 5)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:07:33.906216+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 9)
+[Get Response Code] 2024-02-28 05:07:33.928947+07:00 [xx] 200 (Thread 9)
+[Get Full Response] 2024-02-28 05:07:33.928998+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinPaymentQrisMpmId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 54</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 54<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-28 05:07:33","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} (Thread 9)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:07:41.947190+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentVaId":"40","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:07:41.967827+07:00 [xx] 200 (Thread 1)
+[Get Full Response] 2024-02-28 05:07:41.967873+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: ref_cashinPaymentQrisMpmId</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 54</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 54<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-28 05:07:41","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:33:12.714227+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 8)
+[Get Response Code] 2024-02-28 05:33:17.807696+07:00 [xx] 200 (Thread 8)
+[Get Full Response] 2024-02-28 05:33:17.807748+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: filename</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 279</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 279<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: httpCode</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 285</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 285<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: httpCode</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 289</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 289<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-28 05:33:17","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseBody":"HTTP\/2 200 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:33:17 GMT\r\ncontent-type: application\/json; charset=UTF-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 8)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:36:43.461213+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 3)
+[Get Response Code] 2024-02-28 05:36:43.515587+07:00 [xx] 200 (Thread 3)
+[Get Full Response] 2024-02-28 05:36:43.515638+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined variable: filename</p>
+<p>Filename: controllers/Notification.php</p>
+<p>Line Number: 279</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 279<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: QrisMpm_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-02-28 05:36:43","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseBody":"HTTP\/2 200 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:36:43 GMT\r\ncontent-type: application\/json; charset=UTF-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 3)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:37:14.643236+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 10)
+[Get Response Code] 2024-02-28 05:37:14.699437+07:00 [xx] 200 (Thread 10)
+[Get Full Response] 2024-02-28 05:37:14.699490+07:00 [xx] {"responseDatetime":"2024-02-28 05:37:14","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseBody":"HTTP\/2 200 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:37:14 GMT\r\ncontent-type: application\/json; charset=UTF-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 10)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:39:59.367242+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 2)
+[Get Response Code] 2024-02-28 05:39:59.423176+07:00 [xx] 200 (Thread 2)
+[Get Full Response] 2024-02-28 05:39:59.423227+07:00 [xx] {"responseDatetime":"2024-02-28 05:39:59","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseBody":"HTTP\/2 200 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:39:59 GMT\r\ncontent-type: application\/json; charset=UTF-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 2)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:44:40.709199+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 4)
+[Get Response Code] 2024-02-28 05:44:55.830927+07:00 [xx] 200 (Thread 4)
+[Get Full Response] 2024-02-28 05:44:55.830975+07:00 [xx] {"responseDatetime":"2024-02-28 05:44:55","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":400,"responseBody":"HTTP\/2 400 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:44:55 GMT\r\ncontent-type: application\/json; charset=utf-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 4)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:46:28.788271+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 5)
+[Get Response Code] 2024-02-28 05:46:43.904293+07:00 [xx] 200 (Thread 5)
+[Get Full Response] 2024-02-28 05:46:43.904346+07:00 [xx] {"responseDatetime":"2024-02-28 05:46:43","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":400,"responseBody":"HTTP\/2 400 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:46:43 GMT\r\ncontent-type: application\/json; charset=utf-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 5)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:55:34.909212+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"31","merchantId":"1231"}}' (Thread 9)
+[Get Response Code] 2024-02-28 05:55:50.057527+07:00 [xx] 200 (Thread 9)
+[Get Full Response] 2024-02-28 05:55:50.057577+07:00 [xx] {"responseDatetime":"2024-02-28 05:55:50","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240212_00000031","transactionId":"1707715764874000","datetimePayment":"2024-02-12 12:29:40","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-14 18:00:00","signature":"3fa7442cfc5437d1df105db14007eb2a9de6987a8f2c3c07cdcc6b5b42fe59da"},"responseHttpCode":400,"responseBody":"HTTP\/2 400 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:55:50 GMT\r\ncontent-type: application\/json; charset=utf-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 9)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:57:12.282242+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"31","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:57:12.339033+07:00 [xx] 200 (Thread 1)
+[Get Full Response] 2024-02-28 05:57:12.339081+07:00 [xx] {"responseDatetime":"2024-02-28 05:57:12","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240212_00000031","transactionId":"1707715764874000","datetimePayment":"2024-02-12 12:29:40","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-14 18:00:00","signature":"3fa7442cfc5437d1df105db14007eb2a9de6987a8f2c3c07cdcc6b5b42fe59da"},"responseHttpCode":200,"responseBody":"HTTP\/2 200 \r\nserver: nginx\/1.20.1\r\ndate: Tue, 27 Feb 2024 22:57:12 GMT\r\ncontent-type: application\/json; charset=utf-8\r\ncontent-length: 26\r\nx-powered-by: PHP\/7.4.33\r\n\r\n{\"responseCode\":\"SUCCESS\"}"}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:59:02.561277+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 8)
+[Get Response Code] 2024-02-28 05:59:02.625006+07:00 [xx] 200 (Thread 8)
+[Get Full Response] 2024-02-28 05:59:02.625055+07:00 [xx] {"responseDatetime":"2024-02-28 05:59:02","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} (Thread 8)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:00:25.754273+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"31","merchantId":"1231"}}' (Thread 3)
+[Get Response Code] 2024-02-28 06:00:25.810177+07:00 [xx] 200 (Thread 3)
+[Get Full Response] 2024-02-28 06:00:25.810225+07:00 [xx] {"responseDatetime":"2024-02-28 06:00:25","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240212_00000031","transactionId":"1707715764874000","datetimePayment":"2024-02-12 12:29:40","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-14 18:00:00","signature":"3fa7442cfc5437d1df105db14007eb2a9de6987a8f2c3c07cdcc6b5b42fe59da"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:00:25 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} (Thread 3)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:01:07.595258+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"32","merchantId":"1231"}}' (Thread 10)
+[Get Response Code] 2024-02-28 06:01:07.653012+07:00 [xx] 200 (Thread 10)
+[Get Full Response] 2024-02-28 06:01:07.653059+07:00 [xx] {"responseDatetime":"2024-02-28 06:01:07","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Dynamic","invoiceNo":"QRIS_MPM_240220_00000032","transactionId":"1708428337114000","datetimePayment":"2024-02-20 18:26:13","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-22 18:00:00","signature":"e9842eb0d709994312ade78d8931f6b2d633216b2d836a1103aaed4882e17d4c"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:01:07 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} (Thread 10)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:04:41.656188+07:00 [xx] b'{"msgType":"consumer_notification_qris_mpm","msgInfo":{"ref_cashinPaymentQrisMpmId":"31","merchantId":"1231"}}' (Thread 2)
+[Get Response Code] 2024-02-28 06:04:41.713443+07:00 [xx] 200 (Thread 2)
+[Get Full Response] 2024-02-28 06:04:41.713491+07:00 [xx] {"responseDatetime":"2024-02-28 06:04:41","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelType":"Recurring","invoiceNo":"QRIS_MPM_240212_00000031","transactionId":"1707715764874000","datetimePayment":"2024-02-12 12:29:40","amount":15000,"mdr":"0.90","fee":135,"isSettlementRealtime":false,"settlementDate":"2024-02-14 18:00:00","signature":"3fa7442cfc5437d1df105db14007eb2a9de6987a8f2c3c07cdcc6b5b42fe59da"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:04:41 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} (Thread 2)
+================ (Thread {self.thread_id})
+

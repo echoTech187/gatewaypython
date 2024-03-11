@@ -1647,3 +1647,393 @@ p {
 [Get Full Response] 2024-02-11 23:17:06.196727+07:00 [xx] {"responseDatetime":"2024-02-11 23:17:06","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1421', 'merchantId': '1231'}} (Thread 1)
 ================ (Thread {self.thread_id})
 
+[x] Received 2024-02-12 10:47:28.394249+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"sda","merchantId":"asd"}}' (Thread 1)
+[Get Response Code] 2024-02-12 10:47:28.414683+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 'sda', 'merchantId': 'asd'}} (Thread 1)
+[Get Full Response] 2024-02-12 10:47:28.414741+07:00 [xx] {"responseDatetime":"2024-02-12 10:47:28","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 'sda', 'merchantId': 'asd'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 11:04:51.538341+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 11:04:51.592837+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 11:04:51.592897+07:00 [xx] {"responseDatetime":"2024-02-12 11:04:51","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 11:09:22.934243+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 11:09:22.990222+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 11:09:22.990281+07:00 [xx] {"responseDatetime":"2024-02-12 11:09:22","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 11:49:07.852160+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 11:49:07.905662+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 11:49:07.905719+07:00 [xx] {"responseDatetime":"2024-02-12 11:49:07","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 12:20:13.566240+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":15,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 12:20:13.620737+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 15, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 12:20:13.620796+07:00 [xx] {"responseDatetime":"2024-02-12 12:20:13","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 15, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 12:21:07.927284+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":16,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 12:21:07.981755+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 16, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 12:21:07.981814+07:00 [xx] {"responseDatetime":"2024-02-12 12:21:07","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 16, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-12 15:36:59.978222+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"10","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-12 15:37:00.032677+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-12 15:37:00.032738+07:00 [xx] {"responseDatetime":"2024-02-12 15:37:00","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '10', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:10:47.038305+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"16","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-16 11:10:47.093037+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '16', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-16 11:10:47.093096+07:00 [xx] {"responseDatetime":"2024-02-16 11:10:47","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '16', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 11:11:38.146246+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"1231","merchantId":"13"}}' (Thread 1)
+[Get Response Code] 2024-02-16 11:11:38.166677+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '13'}} (Thread 1)
+[Get Full Response] 2024-02-16 11:11:38.166728+07:00 [xx] {"responseDatetime":"2024-02-16 11:11:38","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '13'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-16 12:49:15.739310+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"1231","merchantId":"16"}}' (Thread 1)
+[Get Response Code] 2024-02-16 12:49:15.759007+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '16'}} (Thread 1)
+[Get Full Response] 2024-02-16 12:49:15.759052+07:00 [xx] {"responseDatetime":"2024-02-16 12:49:15","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '16'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-17 01:15:12.408270+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"1231","merchantId":"16"}}' (Thread 1)
+[Get Response Code] 2024-02-17 01:15:12.428691+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '16'}} (Thread 1)
+[Get Full Response] 2024-02-17 01:15:12.428750+07:00 [xx] {"responseDatetime":"2024-02-17 01:15:12","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '1231', 'merchantId': '16'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:51:41.931262+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:51:41.953370+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:51:41.953434+07:00 [xx] {"responseDatetime":"2024-02-21 00:51:41","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:52:02.853195+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":17,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:52:02.909384+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 17, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:52:02.909460+07:00 [xx] {"responseDatetime":"2024-02-21 00:52:02","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 17, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:52:27.561266+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:52:27.582895+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:52:27.582954+07:00 [xx] {"responseDatetime":"2024-02-21 00:52:27","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:52:28.932286+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:52:28.954313+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:52:28.954372+07:00 [xx] {"responseDatetime":"2024-02-21 00:52:28","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:52:40.563305+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:52:40.584908+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:52:40.584967+07:00 [xx] {"responseDatetime":"2024-02-21 00:52:40","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:53:41.178187+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:53:41.199537+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:53:41.199588+07:00 [xx] {"responseDatetime":"2024-02-21 00:53:41","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:54:41.827186+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":18,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:54:41.882736+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 18, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:54:41.882794+07:00 [xx] {"responseDatetime":"2024-02-21 00:54:41","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 18, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:56:09.807202+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":19,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:56:09.861838+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 19, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:56:09.861897+07:00 [xx] {"responseDatetime":"2024-02-21 00:56:09","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 19, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 00:56:50.004296+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":20,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 00:56:50.058287+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 20, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 00:56:50.058347+07:00 [xx] {"responseDatetime":"2024-02-21 00:56:50","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 20, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 01:57:46.271190+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-21 01:57:46.292386+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-21 01:57:46.292456+07:00 [xx] {"responseDatetime":"2024-02-21 01:57:46","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 01:58:46.947187+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-21 01:58:46.967760+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-21 01:58:46.967814+07:00 [xx] {"responseDatetime":"2024-02-21 01:58:46","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 01:59:47.644218+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":21,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 01:59:47.699199+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 21, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 01:59:47.699249+07:00 [xx] {"responseDatetime":"2024-02-21 01:59:47","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 21, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:08:00.370244+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:08:00.390344+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-21 02:08:00.390413+07:00 [xx] {"responseDatetime":"2024-02-21 02:08:00","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:09:00.994182+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:09:01.015460+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-21 02:09:01.015518+07:00 [xx] {"responseDatetime":"2024-02-21 02:09:01","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:10:01.633183+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:10:01.653902+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-21 02:10:01.653962+07:00 [xx] {"responseDatetime":"2024-02-21 02:10:01","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:14:47.148255+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":22,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:14:47.205192+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 22, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:14:47.205253+07:00 [xx] {"responseDatetime":"2024-02-21 02:14:47","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 22, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:17:40.906168+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":23,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:17:40.960920+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 23, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:17:40.960982+07:00 [xx] {"responseDatetime":"2024-02-21 02:17:40","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 23, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:18:10.910256+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:18:10.931684+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:18:10.931738+07:00 [xx] {"responseDatetime":"2024-02-21 02:18:10","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:24:00.992180+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":24,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:24:01.046352+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 24, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:24:01.046428+07:00 [xx] {"responseDatetime":"2024-02-21 02:24:01","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 24, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:38:59.896363+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":25,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:38:59.951208+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 25, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:38:59.951263+07:00 [xx] {"responseDatetime":"2024-02-21 02:38:59","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 25, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:39:58.843278+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":26,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:39:58.896013+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 26, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:39:58.896068+07:00 [xx] {"responseDatetime":"2024-02-21 02:39:58","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 26, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:41:13.808167+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":27,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:41:13.862293+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 27, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:41:13.862351+07:00 [xx] {"responseDatetime":"2024-02-21 02:41:13","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 27, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:42:18.353217+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":28,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:42:18.407327+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 28, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:42:18.407401+07:00 [xx] {"responseDatetime":"2024-02-21 02:42:18","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 28, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:43:17.414268+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":29,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:43:17.467983+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 29, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:43:17.468039+07:00 [xx] {"responseDatetime":"2024-02-21 02:43:17","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 29, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 02:44:23.178176+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":30,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 02:44:23.233598+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 30, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 02:44:23.233652+07:00 [xx] {"responseDatetime":"2024-02-21 02:44:23","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 30, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-21 17:02:28.176276+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":34,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-21 17:02:28.233342+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 34, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-21 17:02:28.233412+07:00 [xx] {"responseDatetime":"2024-02-21 17:02:28","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"400XX01\",\"responseMessage\":\"Invalid Field Format. Unknown method\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 34, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 03:48:16.910204+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":35,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 03:48:16.953458+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 35, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 03:48:16.953516+07:00 [xx] {"responseDatetime":"2024-02-23 03:48:16","responseCode":"SUCCESS","responseDetail":"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>404 Page Not Found<\/title>\n<style type=\"text\/css\">\n\n::selection { background-color: #E13300; color: white; }\n::-moz-selection { background-color: #E13300; color: white; }\n\nbody {\n\tbackground-color: #fff;\n\tmargin: 40px;\n\tfont: 13px\/20px normal Helvetica, Arial, sans-serif;\n\tcolor: #4F5155;\n}\n\na {\n\tcolor: #003399;\n\tbackground-color: transparent;\n\tfont-weight: normal;\n}\n\nh1 {\n\tcolor: #444;\n\tbackground-color: transparent;\n\tborder-bottom: 1px solid #D0D0D0;\n\tfont-size: 19px;\n\tfont-weight: normal;\n\tmargin: 0 0 14px 0;\n\tpadding: 14px 15px 10px 15px;\n}\n\ncode {\n\tfont-family: Consolas, Monaco, Courier New, Courier, monospace;\n\tfont-size: 12px;\n\tbackground-color: #f9f9f9;\n\tborder: 1px solid #D0D0D0;\n\tcolor: #002166;\n\tdisplay: block;\n\tmargin: 14px 0 14px 0;\n\tpadding: 12px 10px 12px 10px;\n}\n\n#container {\n\tmargin: 10px;\n\tborder: 1px solid #D0D0D0;\n\tbox-shadow: 0 0 8px #D0D0D0;\n}\n\np {\n\tmargin: 12px 15px 12px 15px;\n}\n<\/style>\n<\/head>\n<body>\n\t<div id=\"container\">\n\t\t<h1>404 Page Not Found<\/h1>\n\t\t<p>The page you requested was not found.<\/p>\t<\/div>\n<\/body>\n<\/html>"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 35, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 03:52:37.051219+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":36,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 03:52:37.105563+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 36, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 03:52:37.105616+07:00 [xx] {"responseDatetime":"2024-02-23 03:52:37","responseCode":"SUCCESS","responseDetail":"\n<div style=\"border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;\">\n\n<h4>A PHP Error was encountered<\/h4>\n\n<p>Severity: Notice<\/p>\n<p>Message:  Undefined index: msgInfo<\/p>\n<p>Filename: controllers\/GetSampleNotification.php<\/p>\n<p>Line Number: 74<\/p>\n\n\n\t<p>Backtrace:<\/p>\n\t\n\t\t\n\t\n\t\t\n\t\n\t\t\n\t\t\t<p style=\"margin-left:10px\">\n\t\t\tFile: \/var\/www\/html\/application\/controllers\/GetSampleNotification.php<br \/>\n\t\t\tLine: 74<br \/>\n\t\t\tFunction: _error_handler\t\t\t<\/p>\n\n\t\t\n\t\n\t\t\n\t\t\t<p style=\"margin-left:10px\">\n\t\t\tFile: \/var\/www\/html\/application\/libraries\/REST_Controller.php<br \/>\n\t\t\tLine: 766<br \/>\n\t\t\tFunction: Va_post\t\t\t<\/p>\n\n\t\t\n\t\n\t\t\n\t\n\t\t\n\t\t\t<p style=\"margin-left:10px\">\n\t\t\tFile: \/var\/www\/html\/index.php<br \/>\n\t\t\tLine: 320<br \/>\n\t\t\tFunction: require_once\t\t\t<\/p>\n\n\t\t\n\t\n\n<\/div>{\"responseDatetime\":\"2024-02-23 03:52:37\",\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 36, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 03:53:48.565193+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":37,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 03:53:48.619509+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 37, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 03:53:48.619567+07:00 [xx] {"responseDatetime":"2024-02-23 03:53:48","responseCode":"SUCCESS","responseDetail":"{\"responseDatetime\":\"2024-02-23 03:53:48\",\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 37, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:13:13.626330+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":38,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:13:13.679524+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 38, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:13:13.679580+07:00 [xx] {"responseDatetime":"2024-02-23 04:13:13","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 38, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:41:22.588188+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":40,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:41:22.642310+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 40, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:41:22.642368+07:00 [xx] {"responseDatetime":"2024-02-23 04:41:22","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 40, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:49:07.861152+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:49:07.881524+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:49:07.881573+07:00 [xx] {"responseDatetime":"2024-02-23 04:49:07","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:50:08.530097+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:50:08.550969+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:50:08.551021+07:00 [xx] {"responseDatetime":"2024-02-23 04:50:08","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:51:09.262305+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:51:09.283415+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:51:09.283470+07:00 [xx] {"responseDatetime":"2024-02-23 04:51:09","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 04:54:08.233129+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":41,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-23 04:54:08.286386+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 41, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-23 04:54:08.286455+07:00 [xx] {"responseDatetime":"2024-02-23 04:54:08","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 41, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:25:51.853354+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:25:51.873556+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:25:51.873615+07:00 [xx] {"responseDatetime":"2024-02-23 12:25:51","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:25:52.057238+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:25:52.077901+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:25:52.077960+07:00 [xx] {"responseDatetime":"2024-02-23 12:25:52","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:26:00.725217+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:26:00.745095+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:26:00.745147+07:00 [xx] {"responseDatetime":"2024-02-23 12:26:00","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:26:52.972145+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:26:52.991808+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:26:52.991863+07:00 [xx] {"responseDatetime":"2024-02-23 12:26:52","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:26:53.162165+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:26:53.182002+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:26:53.182058+07:00 [xx] {"responseDatetime":"2024-02-23 12:26:53","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:27:01.506457+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:27:01.527704+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:27:01.527759+07:00 [xx] {"responseDatetime":"2024-02-23 12:27:01","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:27:53.736494+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:27:53.756788+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:27:53.756847+07:00 [xx] {"responseDatetime":"2024-02-23 12:27:53","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-23 12:28:02.240183+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":null}}' (Thread 1)
+[Get Response Code] 2024-02-23 12:28:02.261553+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+[Get Full Response] 2024-02-23 12:28:02.261609+07:00 [xx] {"responseDatetime":"2024-02-23 12:28:02","responseCode":"MERCHANT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': None}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-25 22:56:58.570243+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"41","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-25 22:56:58.624503+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-25 22:56:58.624558+07:00 [xx] {"responseDatetime":"2024-02-25 22:56:58","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 11:50:35.667173+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-27 11:50:35.688158+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-27 11:50:35.688212+07:00 [xx] {"responseDatetime":"2024-02-27 11:50:35","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 11:53:24.548292+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":42,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-27 11:53:24.602383+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 42, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-27 11:53:24.602462+07:00 [xx] {"responseDatetime":"2024-02-27 11:53:24","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 42, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 12:07:10.537266+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":43,"merchantId":"1808"}}' (Thread 1)
+[Get Response Code] 2024-02-27 12:07:10.590347+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 43, 'merchantId': '1808'}} (Thread 1)
+[Get Full Response] 2024-02-27 12:07:10.590417+07:00 [xx] {"responseDatetime":"2024-02-27 12:07:10","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 43, 'merchantId': '1808'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 12:17:44.809348+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":null,"merchantId":"1808"}}' (Thread 1)
+[Get Response Code] 2024-02-27 12:17:44.830459+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1808'}} (Thread 1)
+[Get Full Response] 2024-02-27 12:17:44.830516+07:00 [xx] {"responseDatetime":"2024-02-27 12:17:44","responseCode":"PAYMENT_NOT_FOUND","responseDetail":[]} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': None, 'merchantId': '1808'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 12:18:40.933191+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":44,"merchantId":"1808"}}' (Thread 1)
+[Get Response Code] 2024-02-27 12:18:40.986226+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 44, 'merchantId': '1808'}} (Thread 1)
+[Get Full Response] 2024-02-27 12:18:40.986284+07:00 [xx] {"responseDatetime":"2024-02-27 12:18:40","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 44, 'merchantId': '1808'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 12:19:18.902233+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":45,"merchantId":"1808"}}' (Thread 1)
+[Get Response Code] 2024-02-27 12:19:18.955855+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 45, 'merchantId': '1808'}} (Thread 1)
+[Get Full Response] 2024-02-27 12:19:18.955911+07:00 [xx] {"responseDatetime":"2024-02-27 12:19:18","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 45, 'merchantId': '1808'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-27 12:33:00.950188+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":46,"merchantId":"1808"}}' (Thread 1)
+[Get Response Code] 2024-02-27 12:33:01.005010+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 46, 'merchantId': '1808'}} (Thread 1)
+[Get Full Response] 2024-02-27 12:33:01.005069+07:00 [xx] {"responseDatetime":"2024-02-27 12:33:01","responseCode":"SUCCESS","responseDetail":"{\"responseCode\":\"SUCCESS\"}"} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 46, 'merchantId': '1808'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:08:43.859213+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:08:43.916990+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 05:08:43.917051+07:00 [xx] {"responseDatetime":"2024-02-28 05:08:43","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Static","invoiceNo":"VA_240227_00000042","transactionId":null,"vaNumber":"8558151502477387","datetimePayment":"2024-02-27 11:53:24","amount":12000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-29 18:00:00","signature":"956098349501f5fd48e5a53bf26ec8fd93a737a1778f677971042ed4ee03ac54"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/GetSampleNotification\/Va","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:08:56.164188+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"41","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:08:56.217345+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 05:08:56.217417+07:00 [xx] {"responseDatetime":"2024-02-28 05:08:56","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240223_00000041","transactionId":"1708638827971000","vaNumber":"7888009181809443","datetimePayment":"2024-02-23 04:54:06","amount":16000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-26 18:00:00","signature":"027b67ca613a7c5523c9ad5e620c2a80e1ae5a776fb1ecb9e2b96686bc328858"},"responseHeader":{"url":"https:\/\/stagginggatewayinternal.gidi.co.id\/GetSampleNotification\/Va","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:15:35.858171+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:15:36.484012+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 05:15:36.484072+07:00 [xx] {"responseDatetime":"2024-02-28 05:15:36","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Static","invoiceNo":"VA_240227_00000042","transactionId":null,"vaNumber":"8558151502477387","datetimePayment":"2024-02-27 11:53:24","amount":12000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-29 18:00:00","signature":"956098349501f5fd48e5a53bf26ec8fd93a737a1778f677971042ed4ee03ac54"},"responseHeader":{"url":"https:\/\/gidi.co.id\/coba\/getData.php","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 05:16:36.743203+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 05:16:36.894228+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 05:16:36.894286+07:00 [xx] {"responseDatetime":"2024-02-28 05:16:36","responseCode":"SUCCESS","merchantDetail":{"requestHeader":null,"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Static","invoiceNo":"VA_240227_00000042","transactionId":null,"vaNumber":"8558151502477387","datetimePayment":"2024-02-27 11:53:24","amount":12000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-29 18:00:00","signature":"956098349501f5fd48e5a53bf26ec8fd93a737a1778f677971042ed4ee03ac54"},"responseHeader":{"url":"https:\/\/gidi.co.id\/coba\/getData.php","content_type":null,"http_code":0,"header_size":0,"request_size":0,"filetime":-1,"ssl_verify_result":0,"redirect_count":0,"total_time":0,"namelookup_time":0,"connect_time":0,"pretransfer_time":0,"size_upload":0,"size_download":0,"speed_download":0,"speed_upload":0,"download_content_length":-1,"upload_content_length":-1,"starttransfer_time":0,"redirect_time":0,"redirect_url":"","primary_ip":"","certinfo":[],"primary_port":0,"local_ip":"","local_port":0,"http_version":0,"protocol":0,"ssl_verifyresult":0,"scheme":"","appconnect_time_us":0,"connect_time_us":0,"namelookup_time_us":0,"pretransfer_time_us":0,"redirect_time_us":0,"starttransfer_time_us":0,"total_time_us":0},"responseBody":"{\"responseCode\":\"SUCCESS\"}"}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:05:52.120277+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"41","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 06:05:52.175118+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 06:05:52.175178+07:00 [xx] {"responseDatetime":"2024-02-28 06:05:52","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240223_00000041","transactionId":"1708638827971000","vaNumber":"7888009181809443","datetimePayment":"2024-02-23 04:54:06","amount":16000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-26 18:00:00","signature":"027b67ca613a7c5523c9ad5e620c2a80e1ae5a776fb1ecb9e2b96686bc328858"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:05:52 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:06:35.245238+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"42","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 06:06:50.391898+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 06:06:50.391970+07:00 [xx] {"responseDatetime":"2024-02-28 06:06:50","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Static","invoiceNo":"VA_240227_00000042","transactionId":null,"vaNumber":"8558151502477387","datetimePayment":"2024-02-27 11:53:24","amount":12000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-29 18:00:00","signature":"956098349501f5fd48e5a53bf26ec8fd93a737a1778f677971042ed4ee03ac54"},"responseHttpCode":400,"responseHeader":{"http_code":"HTTP\/2 400 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:06:50 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '42', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:08:00.207154+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"41","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 06:08:15.368141+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 06:08:15.368200+07:00 [xx] {"responseDatetime":"2024-02-28 06:08:15","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240223_00000041","transactionId":"1708638827971000","vaNumber":"7888009181809443","datetimePayment":"2024-02-23 04:54:06","amount":16000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-26 18:00:00","signature":"027b67ca613a7c5523c9ad5e620c2a80e1ae5a776fb1ecb9e2b96686bc328858"},"responseHttpCode":400,"responseHeader":{"http_code":"HTTP\/2 400 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:08:15 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:10:32.683172+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"41","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 06:10:32.745006+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 06:10:32.745069+07:00 [xx] {"responseDatetime":"2024-02-28 06:10:32","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240223_00000041","transactionId":"1708638827971000","vaNumber":"7888009181809443","datetimePayment":"2024-02-23 04:54:06","amount":16000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-26 18:00:00","signature":"027b67ca613a7c5523c9ad5e620c2a80e1ae5a776fb1ecb9e2b96686bc328858"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:10:32 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '41', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 06:11:05.593223+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":"40","merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-28 06:11:20.743312+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '40', 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-28 06:11:20.743373+07:00 [xx] {"responseDatetime":"2024-02-28 06:11:20","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240223_00000040","transactionId":"1708638066325000","vaNumber":"7888009185250477","datetimePayment":"2024-02-23 04:41:20","amount":40000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-02-26 18:00:00","signature":"4ddfb004488bc45461ce77efc5384662b8d82303bd709fee98aa70d6a559648f"},"responseHttpCode":400,"responseHeader":{"http_code":"HTTP\/2 400 ","server":"nginx\/1.20.1","date":"Tue, 27 Feb 2024 23:11:20 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': '40', 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 09:47:18.034284+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":47,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 09:47:33.866865+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 47, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 09:47:33.866924+07:00 [xx] {"responseDatetime":"2024-02-28 09:47:33","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000047","transactionId":"M20240228102104385598632","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 09:47:17","amount":50000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"60b351187126ad17ec9d00b30d92dc10d91e4289c368421f367c7dd2568f2ef6"},"responseHttpCode":500,"responseHeader":{"http_code":"HTTP\/2 500 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 02:47:33 GMT","server":"Caddy","status":"500 Internal Server Error","x-powered-by":"PHP\/7.4.2","content-length":"1448"},"responseBody":null}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 47, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 09:51:01.786299+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":48,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 09:51:17.344505+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 48, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 09:51:17.344564+07:00 [xx] {"responseDatetime":"2024-02-28 09:51:17","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000048","transactionId":"M20240228105048372812065","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 09:51:01","amount":50000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"2b4cd47d9777a620f6d55c47957cc3626fada82bc70b47debf3f280a97808c34"},"responseHttpCode":500,"responseHeader":{"http_code":"HTTP\/2 500 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 02:51:17 GMT","server":"Caddy","status":"500 Internal Server Error","x-powered-by":"PHP\/7.4.2","x-ratelimit-limit":"200000","x-ratelimit-remaining":"199996","content-length":"1448"},"responseBody":null}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 48, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 09:53:07.690237+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":49,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 09:53:23.271931+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 49, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 09:53:23.271990+07:00 [xx] {"responseDatetime":"2024-02-28 09:53:23","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000049","transactionId":"M20240228105256464209117","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 09:53:07","amount":50000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"0edd22c8305cd7eafde96e3013bcba639130a261f52f0623fe429abcfe0f2f9b"},"responseHttpCode":500,"responseHeader":{"http_code":"HTTP\/2 500 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 02:53:23 GMT","server":"Caddy","status":"500 Internal Server Error","x-powered-by":"PHP\/7.4.2","x-ratelimit-limit":"200000","x-ratelimit-remaining":"199996","content-length":"1448"},"responseBody":null}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 49, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 10:12:16.077201+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":50,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 10:12:32.846208+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 50, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 10:12:32.846263+07:00 [xx] {"responseDatetime":"2024-02-28 10:12:32","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000050","transactionId":"M20240228111111642346526","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 10:12:15","amount":20000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"d46bab79f11d3ef5c48deeecb51c74ef8e4c0fe7f26402184e6311bd33f1ce3f"},"responseHttpCode":500,"responseHeader":{"http_code":"HTTP\/2 500 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 03:12:32 GMT","server":"Caddy","status":"500 Internal Server Error","x-powered-by":"PHP\/7.4.2","x-ratelimit-limit":"200000","x-ratelimit-remaining":"199996","content-length":"1448"},"responseBody":null}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 50, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 10:13:03.011304+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":51,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 10:13:03.556159+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 51, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 10:13:03.556218+07:00 [xx] {"responseDatetime":"2024-02-28 10:13:03","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000051","transactionId":"M20240228111254347913687","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 10:13:02","amount":50000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"96703a569e7b1e270dae5fda662c2a032a9ee7669375566b4c2de5de1d557333"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 03:13:03 GMT","server":"Caddy","x-powered-by":"PHP\/7.4.2","x-ratelimit-limit":"200000","x-ratelimit-remaining":"199995","content-length":"26"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 51, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-28 10:17:37.423520+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":52,"merchantId":"3046"}}' (Thread 1)
+[Get Response Code] 2024-02-28 10:17:38.419868+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 52, 'merchantId': '3046'}} (Thread 1)
+[Get Full Response] 2024-02-28 10:17:38.419929+07:00 [xx] {"responseDatetime":"2024-02-28 10:17:38","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"3046","submerchantId":"768412","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240228_00000052","transactionId":"M20240228111726471090247","vaNumber":"8558151502477387","datetimePayment":"2024-02-28 10:17:37","amount":50000,"fee":3000,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"b98331e01161bc316b718789e36652079d369eb25690da2e017262cf70fea6f6"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","alt-svc":"h3=\":443\"; ma=2592000","cache-control":"no-cache, private","content-type":"text\/html; charset=UTF-8","date":"Wed, 28 Feb 2024 03:17:38 GMT","server":"Caddy","x-powered-by":"PHP\/7.4.2","x-ratelimit-limit":"200000","x-ratelimit-remaining":"199999","content-length":"26"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 52, 'merchantId': '3046'}} (Thread 1)
+================ (Thread {self.thread_id})
+
+[x] Received 2024-02-29 15:10:43.265299+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":53,"merchantId":"1231"}}' (Thread 1)
+[Get Response Code] 2024-02-29 15:10:43.319852+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 53, 'merchantId': '1231'}} (Thread 1)
+[Get Full Response] 2024-02-29 15:10:43.319912+07:00 [xx] {"responseDatetime":"2024-02-29 15:10:43","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240229_00000053","transactionId":"1709194232270000","vaNumber":"8558151502554039","datetimePayment":"2024-02-29 15:10:42","amount":15000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"426a5c259e725c0bdf09ed4741ea30dc5627871b60682002b7b00b59c640e8ea"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Thu, 29 Feb 2024 08:10:43 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 53, 'merchantId': '1231'}} (Thread 1)
+================ (Thread {self.thread_id})
+

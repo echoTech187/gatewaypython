@@ -20,3 +20,33 @@
  [Get Full Response] 2024-02-06 01:56:44.630235+07:00 [xx] {"responseDatetime":"2024-02-06 01:56:44","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 01:56:44","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 01:56:44","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240206015643LzaP","gv_connect_key":"GV25540391636027606","channel":"VA_BNI","va_display_name":"User 1","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1123-1165"}},"responseLogId":90}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '2', 'merchantId': '1231'}}
 ================
 
+ [x] Received 2024-02-27 12:23:02.218176+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"14","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:23:02.381849+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '14', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:23:02.381903+07:00 [xx] {"responseDatetime":"2024-02-27 12:23:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:23:02","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-27 12:23:02","respondcode":"02","respondmsg":"Invalid Parameters. The Random Number field must be exactly 7 characters in length."},"responseLogId":112}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '14', 'merchantId': '1808'}}
+================
+
+ [x] Received 2024-02-27 12:23:02.382277+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"15","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:23:02.586871+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '15', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:23:02.586926+07:00 [xx] {"responseDatetime":"2024-02-27 12:23:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:23:02","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-27 12:23:02","respondcode":"02","respondmsg":"Invalid Parameters. The Random Number field must be exactly 7 characters in length."},"responseLogId":113}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '15', 'merchantId': '1808'}}
+================
+
+ [x] Received 2024-02-27 12:24:01.670314+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"16","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:24:01.838644+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '16', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:24:01.838694+07:00 [xx] {"responseDatetime":"2024-02-27 12:24:01","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:24:01","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-27 12:24:01","respondcode":"02","respondmsg":"Invalid Parameters. The Random Number field must be exactly 7 characters in length."},"responseLogId":114}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '16', 'merchantId': '1808'}}
+================
+
+ [x] Received 2024-02-27 12:24:01.839030+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"17","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:24:02.049966+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '17', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:24:02.050023+07:00 [xx] {"responseDatetime":"2024-02-27 12:24:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:24:02","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-27 12:24:02","respondcode":"02","respondmsg":"Invalid Parameters. The Random Number field must be exactly 7 characters in length."},"responseLogId":115}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '17', 'merchantId': '1808'}}
+================
+
+ [x] Received 2024-02-27 12:34:01.430285+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"18","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:34:01.701037+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '18', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:34:01.701094+07:00 [xx] {"responseDatetime":"2024-02-27 12:34:01","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:34:01","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-27 12:34:01","respondcode":"01","respondmsg":"Failed, VA Number is in use."},"responseLogId":119}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '18', 'merchantId': '1808'}}
+================
+
+ [x] Received 2024-02-27 12:34:01.701457+07:00 [xx] b'{"msgType":"consumer_pending_recurring_va","msgInfo":{"ref_cashinRecurringVaId":"19","merchantId":"1808"}}'
+ [Get Response Code] 2024-02-27 12:34:02.047794+07:00 [xx] 200 {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '19', 'merchantId': '1808'}}
+ [Get Full Response] 2024-02-27 12:34:02.047846+07:00 [xx] {"responseDatetime":"2024-02-27 12:34:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:34:02","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-27 12:34:02","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240227123401QiGO","gv_connect_key":"GV24773871609948587","channel":"VA_BNI","va_display_name":"Coba Display Recurring 4","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1902-8261"}},"responseLogId":120}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '19', 'merchantId': '1808'}}
+================
+
