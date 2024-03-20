@@ -50,3 +50,5 @@
  [Get Full Response] 2024-02-27 12:34:02.047846+07:00 [xx] {"responseDatetime":"2024-02-27 12:34:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-27 12:34:02","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-27 12:34:02","respondcode":"00","respondmsg":"Success","responddata":{"custom":"VA240227123401QiGO","gv_connect_key":"GV24773871609948587","channel":"VA_BNI","va_display_name":"Coba Display Recurring 4","va_display_email":"technical@bmt.co.id","va_display_phone":"087643723882","va_number":"8558-1431-1902-8261"}},"responseLogId":120}} {'msgType': 'consumer_pending_recurring_va', 'msgInfo': {'ref_cashinRecurringVaId': '19', 'merchantId': '1808'}}
 ================
 
+ [*] 2024-03-12 00:48:19.688299+07:00 Connecting to server ... 
+ [*] 2024-03-12 00:48:19.732050+07:00 Waiting for messages.

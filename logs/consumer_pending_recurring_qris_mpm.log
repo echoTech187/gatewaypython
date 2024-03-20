@@ -130,3 +130,5 @@
  [Get Full Response] 2024-02-06 02:26:07.088952+07:00 [xx] {"responseDatetime":"2024-02-06 02:26:07","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:26:07","responseCode":"SUCCESS","responseDetail":{"respondtime":"2024-02-06 02:26:07","respondcode":"00","respondmsg":"Success","responddata":{"bussiness_name":"Testing Merchant","amount":"0","data_qr":"MDAwMjAxMDEwMjExMjY3MzAwMjFDT00uR1VEQU5HVk9VQ0hFUi5XV1cwMTE4OTM2MDA5MTYzMDAyNTc2MTM2MDIxNTQ4NDIxMTExOTAwMDAwMTAzMDNVTUU1MTQ1MDAxNUlELk9SLkdQTlFSLldXVzAyMTU0ODQyMTExMTkwMDAwMDEwMzAzVU1FNTIwNDQ4MTY1MzAzMzYwMDU4MDJJRDU5MTZUZXN0aW5nIE1lcmNoYW50NjAwMDYxMDUxMjI0MDYyMzkwMzI1UVJfUkNfMjAyNDAyMDEwMzU4MTgyT1QwWTA3MDYxMjMxXzE2MzA0QjVDNA=="}},"responseLogId":198}} {'msgType': 'consumer_pending_recurring_qris_mpm', 'msgInfo': {'ref_cashinRecurringQrisMpmId': '54', 'merchantId': '1231'}}
 ================
 
+ [*] 2024-03-12 00:48:19.718708+07:00 Connecting to server ... 
+ [*] 2024-03-12 00:48:19.762767+07:00 Waiting for messages.

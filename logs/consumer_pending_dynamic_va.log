@@ -711538,3 +711538,25 @@
  [Get Full Response] 2024-02-28 04:28:01.944053+07:00 [xx] {"responseDatetime":"2024-02-28 04:28:01","responseCode":"VA_DYNAMIC_NOT_FOUND","responseDetail":[]} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '57', 'merchantId': '1808'}}
 ================
 
+ [x] Received 2024-03-12 00:11:52.437300+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"79","merchantId":"1231"}}'
+ [Get Response Code] 2024-03-12 00:11:53.471903+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+ [Get Full Response] 2024-03-12 00:11:53.471956+07:00 [xx] {"responseDatetime":"2024-03-12 00:11:53","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-03-12 00:11:53","responseCode":"FAILED","responseDetail":{"response_message":"merchant channel not found","response_code":"04"},"responseLogId":70}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-03-12 00:12:40.998486+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"79","merchantId":"1231"}}'
+ [Get Response Code] 2024-03-12 00:12:41.907014+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+ [Get Full Response] 2024-03-12 00:12:41.907072+07:00 [xx] {"responseDatetime":"2024-03-12 00:12:41","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-03-12 00:12:41","responseCode":"FAILED","responseDetail":{"response_message":"merchant channel not found","response_code":"04"},"responseLogId":71}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+================
+
+ [x] Received 2024-03-12 00:14:01.686999+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"79","merchantId":"1231"}}'
+ [Get Response Code] 2024-03-12 00:14:02.484447+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+ [Get Full Response] 2024-03-12 00:14:02.484521+07:00 [xx] {"responseDatetime":"2024-03-12 00:14:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-03-12 00:14:02","responseCode":"FAILED","responseDetail":{"response_message":"merchant channel not found","response_code":"04"},"responseLogId":72}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '79', 'merchantId': '1231'}}
+================
+
+ [*] 2024-03-12 00:48:19.771846+07:00 Connecting to server ... 
+ [*] 2024-03-12 00:48:19.777890+07:00 Waiting for messages.
+ [x] Received 2024-03-12 01:25:01.715509+07:00 [xx] b'{"msgType":"consumer_pending_dynamic_va","msgInfo":{"ref_cashinDynamicVaId":"82","merchantId":"1231"}}'
+ [Get Response Code] 2024-03-12 01:25:02.543192+07:00 [xx] 200 {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '82', 'merchantId': '1231'}}
+ [Get Full Response] 2024-03-12 01:25:02.543250+07:00 [xx] {"responseDatetime":"2024-03-12 01:25:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-03-12 01:25:02","responseCode":"SUCCESS","responseDetail":{"response_code":"00","transaction_id":"f01610a4-5d65-4bd2-8c29-15dbaae85f41","external_id":"240312012501cc3964","order_id":"VADY20240312012252aIWOW","currency":"IDR","transaction_status":"ACTIVE","payment_method":"BANK_TRANSFER","payment_channel":"PERMATA","callback_url":"https:\/\/stagginggatewayexternal.gidi.co.id\/ifp\/Callback\/Va","payment_details":{"payment_system":"CLOSED","billing_name":"Coba Display Dynamic","va_number":"7888009181234567","amount":16000,"total_fee_amount":0,"total_promo_amount":0,"total_amount":16000,"is_multi_use":false,"is_customer_paying_fee":false,"expired_time":"2024-05-12T04:28:00.811+07:00","transaction_description":"Dynamic VA"},"customer_details":{"email":"ian@gidi.co.id","full_name":"Gidi Dev 1 SubMerchant1","phone":"087643723882"},"item_details":[]},"responseLogId":76}} {'msgType': 'consumer_pending_dynamic_va', 'msgInfo': {'ref_cashinDynamicVaId': '82', 'merchantId': '1231'}}
+================
+

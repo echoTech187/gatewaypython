@@ -2037,3 +2037,3052 @@ p {
 [Get Full Response] 2024-02-29 15:10:43.319912+07:00 [xx] {"responseDatetime":"2024-02-29 15:10:43","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_bni","channelType":"Dynamic","invoiceNo":"VA_240229_00000053","transactionId":"1709194232270000","vaNumber":"8558151502554039","datetimePayment":"2024-02-29 15:10:42","amount":15000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-03-01 18:00:00","signature":"426a5c259e725c0bdf09ed4741ea30dc5627871b60682002b7b00b59c640e8ea"},"responseHttpCode":200,"responseHeader":{"http_code":"HTTP\/2 200 ","server":"nginx\/1.20.1","date":"Thu, 29 Feb 2024 08:10:43 GMT","content-type":"application\/json; charset=utf-8","content-length":"26","x-powered-by":"PHP\/7.4.33"},"responseBody":{"responseCode":"SUCCESS"}}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 53, 'merchantId': '1231'}} (Thread 1)
 ================ (Thread {self.thread_id})
 
+[*] 2024-03-12 00:48:19.507895+07:00 Connecting to server ... (Thread 1)
+[*] 2024-03-12 00:48:19.509334+07:00 Connecting to server ... (Thread 2)
+[*] 2024-03-12 00:48:19.514199+07:00 Connecting to server ... (Thread 3)
+[*] 2024-03-12 00:48:19.523540+07:00 Waiting for messages. (Thread 1)
+[*] 2024-03-12 00:48:19.524016+07:00 Waiting for messages. (Thread 2)
+[*] 2024-03-12 00:48:19.535517+07:00 Connecting to server ... (Thread 4)
+[*] 2024-03-12 00:48:19.562948+07:00 Waiting for messages. (Thread 3)
+[*] 2024-03-12 00:48:19.579877+07:00 Waiting for messages. (Thread 4)
+[*] 2024-03-12 00:48:19.582568+07:00 Connecting to server ... (Thread 5)
+[*] 2024-03-12 00:48:19.597460+07:00 Connecting to server ... (Thread 6)
+[*] 2024-03-12 00:48:19.633539+07:00 Connecting to server ... (Thread 7)
+[*] 2024-03-12 00:48:19.659233+07:00 Waiting for messages. (Thread 5)
+[*] 2024-03-12 00:48:19.664880+07:00 Waiting for messages. (Thread 6)
+[*] 2024-03-12 00:48:19.675621+07:00 Connecting to server ... (Thread 8)
+[*] 2024-03-12 00:48:19.695601+07:00 Waiting for messages. (Thread 7)
+[*] 2024-03-12 00:48:19.711076+07:00 Connecting to server ... (Thread 9)
+[*] 2024-03-12 00:48:19.728113+07:00 Connecting to server ... (Thread 10)
+[*] 2024-03-12 00:48:19.745341+07:00 Waiting for messages. (Thread 8)
+[*] 2024-03-12 00:48:19.758952+07:00 Waiting for messages. (Thread 10)
+[*] 2024-03-12 00:48:19.759412+07:00 Waiting for messages. (Thread 9)
+[x] Received 2024-03-12 01:05:04.978213+07:00 [xx] b'{"msgType":"consumer_notification_va","msgInfo":{"ref_cashinPaymentVaId":54,"merchantId":"1231"}}' (Thread 2)
+[Get Response Code] 2024-03-12 01:05:20.021541+07:00 [xx] 200 [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 54, 'merchantId': '1231'}} (Thread 2)
+[Get Full Response] 2024-03-12 01:05:20.021603+07:00 [xx] 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  fopen(application/logs/debug/202403_https://stagginggatewayinternal.gidi.co.id/GetSampleNotification/Va_Curl.log): failed to open stream: No such file or directory</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 29</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 29<br />
+			Function: fopen			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_init() expects parameter 1 to be string, array given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 31</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 31<br />
+			Function: curl_init			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 32</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 32<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 33</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 33<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 34</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 34<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 35</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 35<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 36</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 36<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 37</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 37<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 38</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 38<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 39</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 39<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_exec() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 40</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 40<br />
+			Function: curl_exec			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 42</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 42<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 47</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 47<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_close() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 49</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 49<br />
+			Function: curl_close			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 441<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  fopen(application/logs/debug/202403_https://stagginggatewayinternal.gidi.co.id/GetSampleNotification/Va_Curl.log): failed to open stream: No such file or directory</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 29</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 29<br />
+			Function: fopen			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_init() expects parameter 1 to be string, array given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 31</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 31<br />
+			Function: curl_init			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 32</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 32<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 33</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 33<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 34</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 34<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 35</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 35<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 36</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 36<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 37</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 37<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 38</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 38<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 39</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 39<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_exec() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 40</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 40<br />
+			Function: curl_exec			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 42</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 42<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 47</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 47<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_close() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 49</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 49<br />
+			Function: curl_close			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 444<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  fopen(application/logs/debug/202403_https://stagginggatewayinternal.gidi.co.id/GetSampleNotification/Va_Curl.log): failed to open stream: No such file or directory</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 29</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 29<br />
+			Function: fopen			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_init() expects parameter 1 to be string, array given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 31</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 31<br />
+			Function: curl_init			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 32</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 32<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 33</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 33<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 34</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 34<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 35</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 35<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 36</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 36<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 37</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 37<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 38</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 38<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 39</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 39<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_exec() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 40</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 40<br />
+			Function: curl_exec			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 42</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 42<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 47</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 47<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_close() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 49</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 49<br />
+			Function: curl_close			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 447<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  fopen(application/logs/debug/202403_https://stagginggatewayinternal.gidi.co.id/GetSampleNotification/Va_Curl.log): failed to open stream: No such file or directory</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 29</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 29<br />
+			Function: fopen			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_init() expects parameter 1 to be string, array given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 31</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 31<br />
+			Function: curl_init			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 32</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 32<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 33</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 33<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 34</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 34<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 35</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 35<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 36</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 36<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 37</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 37<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 38</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 38<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_setopt() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 39</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 39<br />
+			Function: curl_setopt			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_exec() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 40</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 40<br />
+			Function: curl_exec			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 42</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 42<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_getinfo() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 47</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 47<br />
+			Function: curl_getinfo			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  curl_close() expects parameter 1 to be resource, null given</p>
+<p>Filename: models/M_Global.php</p>
+<p>Line Number: 49</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/models/M_Global.php<br />
+			Line: 49<br />
+			Function: curl_close			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/controllers/Notification.php<br />
+			Line: 450<br />
+			Function: curlProcess			</p>
+
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/application/libraries/REST_Controller.php<br />
+			Line: 766<br />
+			Function: Va_post			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: /var/www/html/index.php<br />
+			Line: 320<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>{"responseDatetime":"2024-03-12 01:05:20","responseCode":"SUCCESS","merchantDetail":{"requestHeader":["Content-Type: application\/json"],"requestBody":{"merchantId":"1231","submerchantId":"1","channelId":"va_permata","channelType":"Dynamic","invoiceNo":"VA_240312_00000054","transactionId":"1710176432860000","vaNumber":"7888009181234567","datetimePayment":"2024-03-12 01:05:03","amount":15000,"fee":2500,"isSettlementRealtime":false,"settlementDate":"2024-03-13 18:00:00","signature":"afe8a389f4ffb0ecd0e13ac2fc2dbbe265b3a4bb21b271e6e81cfb76420a82b8"},"responseHttpCode":null,"responseHeader":"{\"http_code\":\"\"}","responseBody":null}} [xx] {'msgType': 'consumer_notification_va', 'msgInfo': {'ref_cashinPaymentVaId': 54, 'merchantId': '1231'}} (Thread 2)
+================ (Thread {self.thread_id})
+

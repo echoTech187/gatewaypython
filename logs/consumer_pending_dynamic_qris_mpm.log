@@ -985,3 +985,5 @@ WHERE `id` IS NULL</p><p>Filename: models/M_Global.php</p><p>Line Number: 153</p
  [Get Full Response] 2024-02-06 02:26:02.158514+07:00 [xx] {"responseDatetime":"2024-02-06 02:26:02","responseCode":"SUCCESS","responseDetail":{"responseDatetime":"2024-02-06 02:26:02","responseCode":"FAILED","responseDetail":{"respondtime":"2024-02-06 02:26:02","respondcode":"02","respondmsg":"Invalid Parameters. [Expired Time can't less than now]"},"responseLogId":173}} {'msgType': 'consumer_pending_dynamic_qris_mpm', 'msgInfo': {'ref_cashinDynamicQrisMpmId': '9', 'merchantId': '1231'}}
 ================
 
+ [*] 2024-03-12 00:48:19.549541+07:00 Connecting to server ... 
+ [*] 2024-03-12 00:48:19.616629+07:00 Waiting for messages.
