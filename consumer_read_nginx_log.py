@@ -29,9 +29,9 @@ def parse_nginx_log(log_line):
                     print("This is allow!")
                 else:
 
-                    print("Gidi Response Time Nginx > 10 seconds |", "IP Address:", log_parts[0], "Timestamp:", log_parts[2], "Request Method:", log_parts[4], "Server Name:", log_parts[7], "Request URL:", log_parts[5], "Status Code:", log_parts[8], "Response Time:", response_time)
+                    print("Gidi " + stage_program + " Response Time Nginx > 10 seconds |", "IP Address:", log_parts[0], "Timestamp:", log_parts[2], "Request Method:", log_parts[4], "Server Name:", log_parts[7], "Request URL:", log_parts[5], "Status Code:", log_parts[8], "Response Time:", response_time)
                     
-                    infoText = 'Gidi Response Time Nginx > 10 second | IP Address: ' + str(log_parts[0]) + ' | Timestamp: ' + str(log_parts[2]) + '] | Request Method: ' + str(log_parts[4]) + ' | Server Name: ' + str(log_parts[7]) + ' | Request URL: ' + str(log_parts[5]) + ' | Status Code: ' + str(log_parts[8]) + ' | Response Time: ' + str(response_time)
+                    infoText = 'Gidi ' + stage_program + ' Response Time Nginx > 10 second | IP Address: ' + str(log_parts[0]) + ' | Timestamp: ' + str(log_parts[2]) + '] | Request Method: ' + str(log_parts[4]) + ' | Server Name: ' + str(log_parts[7]) + ' | Request URL: ' + str(log_parts[5]) + ' | Status Code: ' + str(log_parts[8]) + ' | Response Time: ' + str(response_time)
 
                     url = internal_url_hit+"/Rabbitmq/createQueue"
                     payload = json.dumps({
