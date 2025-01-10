@@ -23,7 +23,8 @@ def parse_nginx_log(log_line):
         if len(log_parts) >= 21 and len(log_parts[0]) > 1:
         
             response_time = float(log_parts[9])
-            if response_time > 10:
+            http_code = log_parts[8]
+            if http_code in ["200", "201", "202", "500", "501", "502", "503", "504", "505", "507", "508", "510", "511"] and response_time > 10:
 
                 if any(substring in log_parts[5] for substring in ['/index.php?History=1']):
                     print("This is allow!")
