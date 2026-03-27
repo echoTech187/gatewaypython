@@ -167,6 +167,8 @@ class RabbitMQConsumerThread(threading.Thread):
 
             print("", flush=True)
 
+        channel.basic_qos(prefetch_count=1)
+
         channel.basic_consume(
             queue=self.queue_name,
             on_message_callback=callback
