@@ -55,7 +55,14 @@ class RabbitMQConsumerThread(threading.Thread):
         )
 
         channel = connection.channel()
-        channel.queue_declare(queue=self.queue_name, durable=True)
+        channel.queue_declare(
+            queue=self.queue_name, 
+            durable=True, 
+            arguments={
+                "x-dead-letter-exchange": "dlx_notifications",
+                "x-dead-letter-routing-key": self.queue_name + "_dlq"
+            }
+        )
 
         print(
             f'[*] {datetime.datetime.now(JakartaTz)} '
