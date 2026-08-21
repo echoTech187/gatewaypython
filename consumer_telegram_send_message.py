@@ -31,14 +31,7 @@ print(' [*] %s Connecting to server ... ' % datetime.datetime.now(JakartaTz), fl
 credentials = pika.PlainCredentials(pika_user, pika_pass)
 connection = pika.BlockingConnection(pika.ConnectionParameters(host_name, host_port, '/', credentials))
 channel = connection.channel()
-channel.queue_declare(
-    queue=queue_name, 
-    durable=True, 
-    arguments={
-        "x-dead-letter-exchange": "dlx_notifications",
-        "x-dead-letter-routing-key": queue_name + "_dlq"
-    }
-)
+channel.queue_declare(queue=queue_name, durable=True)
 
 print(' [*] %s Waiting for messages.' % datetime.datetime.now(JakartaTz), flush=True)
 

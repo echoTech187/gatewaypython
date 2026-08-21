@@ -31,14 +31,7 @@ class RabbitMQConsumerThread(threading.Thread):
         credentials = pika.PlainCredentials(self.pika_user, self.pika_pass)
         connection = pika.BlockingConnection(pika.ConnectionParameters(self.host_name, self.host_port, '/', credentials))
         channel = connection.channel()
-        channel.queue_declare(
-            queue=self.queue_name, 
-            durable=True, 
-            arguments={
-                "x-dead-letter-exchange": "dlx_notifications",
-                "x-dead-letter-routing-key": self.queue_name + "_dlq"
-            }
-        )
+        channel.queue_declare(queue=self.queue_name, durable=True)
 
         print(f'[*] {datetime.datetime.now(JakartaTz)} Waiting for messages. (Thread {self.thread_id})', flush=True)
 
@@ -57,44 +50,35 @@ class RabbitMQConsumerThread(threading.Thread):
                         'Content-Type': 'application/json'
                     }
 
-                    try:
+                    response = requests.request("POST", internal_url_hit+"/WaitingSuccess/dynamicEwallet", headers=headers, data=payload)
 
+                    print(f"[Get Response Code] {datetime.datetime.now(JakartaTz)} [xx] {response.status_code} [xx] {data} (Thread {self.thread_id})", flush=True)
+                    print(f"[Get Full Response] {datetime.datetime.now(JakartaTz)} [xx] {response.text} [xx] {data} (Thread {self.thread_id})", flush=True)
 
-                        response = requests.request("POST", internal_url_hit+"/WaitingSuccess/dynamicEwallet", headers=headers, data=payload, timeout=30)
+                    print("================ (Thread {self.thread_id})", flush=True)
 
+                    if response.status_code == 200:
+                        ch.basic_ack(delivery_tag=method.delivery_tag)
+                    else:
+                        timestamp = time.time()
+                        now = datetime.datetime.now(JakartaTz)
+                        expire = 1000 * int((now.replace(hour=23, minute=59, second=59, microsecond=999999) - now).total_seconds())
 
-                        print(f"[Get Response Code] {datetime.datetime.now(JakartaTz)} [xx] {response.status_code} [xx] {data} (Thread {self.thread_id})", flush=True)
+                        channel.basic_publish(
+                            exchange='',
+                            routing_key=self.queue_name,
+                            body=json.dumps(data),
+                            properties=pika.BasicProperties(
+                                delivery_mode=2,
+                                priority=int(properties.priority) + 1,
+                                expiration=str(expire),
+                                headers=properties.headers
+                            )
+                        )
 
-
-                        print(f"[Get Full Response] {datetime.datetime.now(JakartaTz)} [xx] {response.text} [xx] {data} (Thread {self.thread_id})", flush=True)
-
-
-                        print("================ (Thread {self.thread_id})", flush=True)
-
-
-
-                        if response.status_code == 200:
-
-
-                            ch.basic_ack(delivery_tag=method.delivery_tag)
-
-
-                        else:
-
-
-                            ch.basic_nack(delivery_tag=method.delivery_tag, requeue=False)
-
-
-                            print(f"[!] {datetime.datetime.now(JakartaTz)} Rejected, moved to DLQ (Thread {self.thread_id})", flush=True)
-
-
-                    except Exception as e:
-
-
-                        print(f"[!] {datetime.datetime.now(JakartaTz)} Exception: {e}. Moved to DLQ (Thread {self.thread_id})", flush=True)
-
-
-                        ch.basic_nack(delivery_tag=method.delivery_tag, requeue=False)
+                        ch.basic_ack(delivery_tag=method.delivery_tag)
+                        print("[!] {datetime.datetime.now(JakartaTz)} Rejected, going to sleep for a while (Thread {self.thread_id})", flush=True)
+                        time.sleep(10)
 
                 else:
                     print("Key doesn't exist in JSON data", flush=True)
